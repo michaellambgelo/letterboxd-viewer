@@ -1,19 +1,19 @@
 {
-  "totalWatched": 2759,
-  "uniqueFilms": 2242,
+  "totalWatched": 2761,
+  "uniqueFilms": 2244,
   "totalRewatches": 910,
   "averageRating": 3.88,
   "ratingDistribution": {
     "0.5": 11,
     "1.0": 26,
     "1.5": 32,
-    "2.0": 112,
+    "2.0": 113,
     "2.5": 135,
     "3.0": 310,
     "3.5": 396,
     "4.0": 576,
     "4.5": 405,
-    "5.0": 622,
+    "5.0": 623,
     "unrated": 134
   },
   "filmsByMonth": {
@@ -129,7 +129,7 @@
     "2026-09": 51,
     "2026-10": 46,
     "2026-11": 43,
-    "2026-12": 7
+    "2026-12": 9
   },
   "heatmapData": [
     {
@@ -6574,7 +6574,7 @@
     },
     {
       "date": "2026-12-03",
-      "count": 1
+      "count": 3
     }
   ],
   "filmYearDistribution": {
@@ -6589,7 +6589,7 @@
     "1990s": 176,
     "2000s": 288,
     "2010s": 769,
-    "2020s": 1269
+    "2020s": 1271
   },
   "mostRewatched": [
     {
@@ -6675,6 +6675,34 @@
       "link": "https://letterboxd.com/michaellamb/film/black-mirror-the-national-anthem/1/",
       "title": "Black Mirror: The National Anthem, 2011 - ★★★★",
       "reviewText": "actually this is quite ingenious and my previous 3-star ratings were unkind simply because this wasn't so much sci-fi and is instead sci-fact\n\nalso i just re-subbed to Netflix so a <em>La Bola Negra</em> screening is imminent. what else should i watch? i may only be subbed for the month.",
+      "tags": [],
+      "source": "rss"
+    },
+    {
+      "guid": "letterboxd-entry-1614683939",
+      "filmTitle": "La Bola Negra",
+      "filmYear": 2026,
+      "watchedDate": "2026-12-03",
+      "memberRating": 5.0,
+      "rewatch": false,
+      "tmdbId": 1422041,
+      "link": "https://letterboxd.com/michaellamb/film/la-bola-negra/",
+      "title": "La Bola Negra, 2026 - ★★★★★",
+      "reviewText": "oh my god\n\nthis is epic and artful and 2026 really is the year of gay cinema\n\nmy gay ass crying on and off in the last hour of the runtime got my cat to come lay in my lap",
+      "tags": [],
+      "source": "rss"
+    },
+    {
+      "guid": "letterboxd-entry-1614395350",
+      "filmTitle": "Sitter Wanted",
+      "filmYear": 2026,
+      "watchedDate": "2026-12-03",
+      "memberRating": 2.0,
+      "rewatch": false,
+      "tmdbId": 1529543,
+      "link": "https://letterboxd.com/michaellamb/film/sitter-wanted/",
+      "title": "Sitter Wanted, 2026 - ★★",
+      "reviewText": "do not trust short films suggested on Twitter",
       "tags": [],
       "source": "rss"
     },
@@ -6915,37 +6943,16 @@
       "reviewText": "man this is gorgeous in 4KUHD\n\nI love the miniature work! they don’t make movies like it anymore",
       "tags": [],
       "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1599363303",
-      "filmTitle": "Saved!",
-      "filmYear": 2004,
-      "watchedDate": "2026-11-22",
-      "memberRating": 4.0,
-      "rewatch": true,
-      "tmdbId": 13193,
-      "link": "https://letterboxd.com/michaellamb/film/saved/1/",
-      "title": "Saved!, 2004 - ★★★★",
-      "reviewText": "",
-      "tags": [],
-      "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1596650038",
-      "filmTitle": "Oppenheimer",
-      "filmYear": 2023,
-      "watchedDate": "2026-11-21",
-      "memberRating": 5.0,
-      "rewatch": true,
-      "tmdbId": 872585,
-      "link": "https://letterboxd.com/michaellamb/film/oppenheimer-2023/17/",
-      "title": "Oppenheimer, 2023 - ★★★★★",
-      "reviewText": "apocalypse-maxxing with a Nolan double feature\n\n<i>Oppenheimer</i> followed by <i>The Odyssey</i>",
-      "tags": [],
-      "source": "rss"
     }
   ],
   "highestRated": [
+    {
+      "filmTitle": "La Bola Negra",
+      "filmYear": 2026,
+      "watchedDate": "2026-12-03",
+      "link": "https://letterboxd.com/michaellamb/film/la-bola-negra/",
+      "tmdbId": 1422041
+    },
     {
       "filmTitle": "The Muppet Christmas Carol",
       "filmYear": 1992,
@@ -15537,21 +15544,21 @@
       ]
     },
     "2026": {
-      "totalWatched": 361,
-      "uniqueFilms": 315,
+      "totalWatched": 363,
+      "uniqueFilms": 317,
       "totalRewatches": 130,
       "averageRating": 3.94,
       "ratingDistribution": {
         "0.5": 2,
         "1.0": 5,
         "1.5": 5,
-        "2.0": 10,
+        "2.0": 11,
         "2.5": 21,
         "3.0": 34,
         "3.5": 46,
         "4.0": 73,
         "4.5": 70,
-        "5.0": 88,
+        "5.0": 89,
         "unrated": 7
       },
       "heatmapData": [
@@ -16401,7 +16408,7 @@
         },
         {
           "date": "2026-12-03",
-          "count": 1
+          "count": 3
         }
       ],
       "filmYearDistribution": {
@@ -16414,7 +16421,7 @@
         "1990s": 28,
         "2000s": 27,
         "2010s": 57,
-        "2020s": 209
+        "2020s": 211
       },
       "mostRewatched": [
         {
@@ -16454,6 +16461,12 @@
         }
       ],
       "highestRated": [
+        {
+          "filmTitle": "La Bola Negra",
+          "filmYear": 2026,
+          "watchedDate": "2026-12-03",
+          "link": "https://letterboxd.com/michaellamb/film/la-bola-negra/"
+        },
         {
           "filmTitle": "The Muppet Christmas Carol",
           "filmYear": 1992,
@@ -16507,12 +16520,6 @@
           "filmYear": 2024,
           "watchedDate": "2026-11-10",
           "link": "https://boxd.it/hfOQB5"
-        },
-        {
-          "filmTitle": "Dead Poets Society",
-          "filmYear": 1989,
-          "watchedDate": "2026-11-08",
-          "link": "https://boxd.it/hexaDb"
         }
       ]
     }
@@ -16600,7 +16607,7 @@
     "comedycentral": 1
   },
   "watchlist": {
-    "count": 1591,
+    "count": 1590,
     "oldestAdded": "2020-03-16",
     "newestAdded": "2026-11-19",
     "recentlyAdded": [
@@ -16659,13 +16666,13 @@
         "addedDate": "2026-11-04"
       },
       {
-        "name": "La Bola Negra",
-        "year": 2026,
-        "link": "https://boxd.it/SDaQ",
-        "addedDate": "2026-11-03"
+        "name": "Untitled Sixth Ari Aster Feature Film",
+        "year": null,
+        "link": "https://boxd.it/16ITa",
+        "addedDate": "2026-11-01"
       }
     ],
-    "removedSinceExport": 4,
+    "removedSinceExport": 5,
     "snapshotDate": "2026-11-21",
     "snapshotSource": "letterboxd-michaellamb-2026-11-21-05-45-utc"
   },
