@@ -1,13 +1,13 @@
 {
-  "totalWatched": 2761,
-  "uniqueFilms": 2244,
+  "totalWatched": 2762,
+  "uniqueFilms": 2245,
   "totalRewatches": 910,
   "averageRating": 3.88,
   "ratingDistribution": {
     "0.5": 11,
     "1.0": 26,
     "1.5": 32,
-    "2.0": 113,
+    "2.0": 114,
     "2.5": 135,
     "3.0": 310,
     "3.5": 396,
@@ -129,7 +129,7 @@
     "2026-09": 51,
     "2026-10": 46,
     "2026-11": 43,
-    "2026-12": 9
+    "2026-12": 10
   },
   "heatmapData": [
     {
@@ -6575,6 +6575,10 @@
     {
       "date": "2026-12-03",
       "count": 3
+    },
+    {
+      "date": "2026-12-04",
+      "count": 1
     }
   ],
   "filmYearDistribution": {
@@ -6589,7 +6593,7 @@
     "1990s": 176,
     "2000s": 288,
     "2010s": 769,
-    "2020s": 1271
+    "2020s": 1272
   },
   "mostRewatched": [
     {
@@ -6664,6 +6668,20 @@
     }
   ],
   "recentActivity": [
+    {
+      "guid": "letterboxd-entry-1615209308",
+      "filmTitle": "CHÄIR",
+      "filmYear": 2025,
+      "watchedDate": "2026-12-04",
+      "memberRating": 2.0,
+      "rewatch": false,
+      "tmdbId": 1535058,
+      "link": "https://letterboxd.com/michaellamb/film/chair-2025/",
+      "title": "CHÄIR, 2025 - ★★",
+      "reviewText": "weird editing choices. the jokes were predictable and boring\n\n<a href=\"https://www.youtube.com/watch?v=bcwGUeyz0Ws\">CHÄIR | Horror Short Film | ALTER</a>",
+      "tags": [],
+      "source": "rss"
+    },
     {
       "guid": "letterboxd-entry-1613525298",
       "filmTitle": "Black Mirror: The National Anthem",
@@ -6927,20 +6945,6 @@
       "link": "https://letterboxd.com/michaellamb/film/knives-out-2019/1/",
       "title": "Knives Out, 2019 - ★★★★½",
       "reviewText": "what a <em>Knives Out</em> movie is gonna do is deliver a payoff for every detail it brings to your attention and i love that\n\nfirst time watching the Blu-ray and it looks great",
-      "tags": [],
-      "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1601755226",
-      "filmTitle": "Godzilla",
-      "filmYear": 1954,
-      "watchedDate": "2026-11-24",
-      "memberRating": 4.0,
-      "rewatch": true,
-      "tmdbId": 1678,
-      "link": "https://letterboxd.com/michaellamb/film/godzilla/1/",
-      "title": "Godzilla, 1954 - ★★★★",
-      "reviewText": "man this is gorgeous in 4KUHD\n\nI love the miniature work! they don’t make movies like it anymore",
       "tags": [],
       "source": "rss"
     }
@@ -8867,7 +8871,7 @@
   ],
   "dateRange": {
     "earliest": "2007-05-05",
-    "latest": "2026-12-03"
+    "latest": "2026-12-04"
   },
   "byYear": {
     "2007": {
@@ -15544,15 +15548,15 @@
       ]
     },
     "2026": {
-      "totalWatched": 363,
-      "uniqueFilms": 317,
+      "totalWatched": 364,
+      "uniqueFilms": 318,
       "totalRewatches": 130,
       "averageRating": 3.94,
       "ratingDistribution": {
         "0.5": 2,
         "1.0": 5,
         "1.5": 5,
-        "2.0": 11,
+        "2.0": 12,
         "2.5": 21,
         "3.0": 34,
         "3.5": 46,
@@ -16409,6 +16413,10 @@
         {
           "date": "2026-12-03",
           "count": 3
+        },
+        {
+          "date": "2026-12-04",
+          "count": 1
         }
       ],
       "filmYearDistribution": {
@@ -16421,7 +16429,7 @@
         "1990s": 28,
         "2000s": 27,
         "2010s": 57,
-        "2020s": 211
+        "2020s": 212
       },
       "mostRewatched": [
         {
