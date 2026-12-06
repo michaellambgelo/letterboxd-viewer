@@ -167,11 +167,42 @@ a:hover { color: var(--text-primary); }
 
 /* Heatmap */
 .heatmap-wrapper {
-  /* overflow-x:auto kept as a safety net for very narrow viewports where
-     minmax(10px, 1fr) forces the grid wider than the column. */
+  /* Scrolls sideways when the grid is wider than the column: Lifetime (several
+     years of weeks), or any view on a viewport too narrow for 10px cells. */
   overflow-x: auto;
-  padding-top: 32px;
-  padding-bottom: 32px;
+  padding-top: 0.5rem;
+  padding-bottom: 0.75rem;
+}
+.heatmap-wrapper:focus-visible { outline: 1px solid var(--accent-blue); outline-offset: 2px; }
+
+/* --heatmap-span (set by dashboard.js) = weeks drawn / weeks that fit, so the
+   cells are the same size whether the grid holds one year or seven. */
+/* 30px = the weekday labels (28px + 4px gap) less one 2px column gap, which
+   don't multiply with the weeks. */
+.heatmap-track {
+  width: calc(30px + var(--heatmap-span, 1) * (100% - 30px));
+  /* Never narrower than the grid's own 10px columns (+2px gaps): the pinned
+     weekday labels only stay pinned while their container spans the scroll. */
+  min-width: calc(30px + var(--heatmap-weeks, 53) * 12px);
+}
+/* Pinned blank over the month row's left padding, so a month label scrolling
+   off doesn't sit above the weekday labels. */
+.heatmap-track::before {
+  content: "";
+  display: block;
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  width: 32px;
+  height: 16px;
+  margin-bottom: -16px;
+  background: var(--bg-primary);
+}
+
+.heatmap-note {
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+  margin-top: -0.75rem;
 }
 
 .heatmap-container {
@@ -186,6 +217,12 @@ a:hover { color: var(--text-primary); }
   gap: 2px;
   width: 28px;
   flex-shrink: 0;
+  /* Pinned while the grid scrolls under it; the shadow covers the 4px gap. */
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background: var(--bg-primary);
+  box-shadow: 4px 0 0 var(--bg-primary);
 }
 
 .heatmap-label {
@@ -226,6 +263,8 @@ a:hover { color: var(--text-primary); }
   text-align: left;
   white-space: nowrap;
 }
+/* Lifetime: January carries the year. */
+.heatmap-month-label.is-year { color: var(--text-secondary); font-weight: 600; }
 
 .heatmap-cell {
   aspect-ratio: 1;
@@ -238,9 +277,10 @@ a:hover { color: var(--text-primary); }
 .heatmap-cell[data-count="1"] { background: #1b4332; }
 .heatmap-cell[data-count="2"] { background: #2d6a4f; }
 .heatmap-cell[data-count="3"] { background: #40916c; }
-.heatmap-cell[data-count="4"],
-.heatmap-cell[data-count="5"],
-.heatmap-cell[data-count="6"] { background: #52b788; }
+.heatmap-cell[data-count="4"] { background: #52b788; } /* 4 or more; see HEATMAP_TOP_STEP */
+
+/* Padding days outside the year, and days that haven't happened yet. */
+.heatmap-cell.is-blank { visibility: hidden; }
 
 /* Single shared tooltip on <body>, positioned by dashboard.js. It must live
    outside .heatmap-wrapper, whose overflow-x:auto would clip it at the edges. */
@@ -264,18 +304,25 @@ a:hover { color: var(--text-primary); }
 
 .heatmap-legend {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 4px;
-  margin-top: 0.75rem;
+  gap: 4px 10px;
+  margin-top: 0.25rem;
   font-size: 11px;
   color: var(--text-muted);
   padding-left: 32px;
 }
 
+.heatmap-legend-step {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-variant-numeric: tabular-nums;
+}
+
 .heatmap-legend-cell {
   width: 12px;
   height: 12px;
-  border-radius: 2px;
 }
 
 /* Charts */
@@ -1911,6 +1958,11 @@ a.rolodex-film:hover .rolodex-film-title { color: var(--text-primary); }
   height: 1.25rem;
   border-bottom: 1px solid var(--border);
 }
+/* The first 10% (PRE_SLOT in rewatches.js) is the compressed early slot, tinted
+   rather than ruled so it can't be read as a tick. */
+.rw-strip.has-break {
+  background: linear-gradient(to right, var(--bg-hover) 10%, transparent 10%);
+}
 .rw-tick {
   position: absolute;
   bottom: 0;
@@ -1947,12 +1999,14 @@ a.rw-tick:hover, a.rw-tick:focus-visible { background: var(--text-primary); outl
 .rw-axis-mark {
   position: absolute;
   top: 0;
-  transform: translateX(-50%);
+  padding-left: 3px;
+  border-left: 1px solid var(--border);
   font-size: 0.6875rem;
+  line-height: 1rem;
   color: var(--text-muted);
   font-variant-numeric: tabular-nums;
 }
-.rw-axis-mark::before { content: "'"; }
+.rw-axis-pre { border-left: none; padding-left: 0; }
 
 .rw-undiaried summary { cursor: pointer; color: var(--accent-blue); font-size: 0.875rem; }
 .rw-undiaried-list {

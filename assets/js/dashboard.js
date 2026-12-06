@@ -272,7 +272,7 @@
     heatmapTip.style.top = `${Math.round(top)}px`;
   }
 
-  // Bound once per grid element — renderHeatmap re-runs on every year switch.
+  // Bound once on #heatmap-body — renderHeatmap re-runs on every year switch.
   function bindHeatmapTooltip(container) {
     if (heatmapTip) return;
     heatmapTip = document.createElement('div');
@@ -293,131 +293,139 @@
   }
 
   // Heatmap
-  function renderHeatmap(heatmapData, dateRange, options) {
-    const container = document.getElementById('heatmap-grid');
-    const monthLabels = document.getElementById('heatmap-months');
-    if (!container) return;
-    bindHeatmapTooltip(container);
-    hideHeatmapTooltip();
+  //
+  // One grid of week columns (Sunday first). A selected year draws that
+  // calendar year. Lifetime draws one continuous strip from the first
+  // non-sparse year to today: it opens scrolled to the right-hand end, so the
+  // last 52 weeks are in view at the same size as a year, and earlier history
+  // is a scroll to the left.
 
-    // Build a lookup of date -> count
-    const counts = {};
-    let maxCount = 0;
-    for (const d of heatmapData) {
-      counts[d.date] = d.count;
-      if (d.count > maxCount) maxCount = d.count;
-    }
+  // Years with fewer logs than this are left off the Lifetime strip and
+  // counted in its caption instead. Same threshold the Rewatches page uses.
+  const SPARSE_YEAR_LOGS = 50;
+  // The colour scale's top step: this many films or more share one colour.
+  // Keep in step with the legend in index.html and the data-count rules in CSS.
+  const HEATMAP_TOP_STEP = 4;
+  // Week columns that fit the visible width (a calendar year needs 53).
+  const HEATMAP_VISIBLE_WEEKS = 53;
+  const WEEKDAY_LABELS = ['', 'Mon', '', 'Wed', '', 'Fri', ''];
 
-    let start;
-    let end;
-    if (options && options.scope === 'year' && options.year) {
-      // Fixed calendar-year window: Jan 1 → Dec 31 of the selected year,
-      // padded outward to Sunday/Saturday week boundaries.
-      start = new Date(options.year, 0, 1);
-      end = new Date(options.year, 11, 31);
-      end.setDate(end.getDate() + (6 - end.getDay()));
-      start.setDate(start.getDate() - start.getDay());
-    } else {
-      // Lifetime: trailing 52 weeks, ending at/after today.
-      const dataLatest = dateRange.latest ? new Date(dateRange.latest + 'T00:00:00') : new Date();
-      const today = new Date();
-      today.setHours(0, 0, 0, 0);
-      const latest = dataLatest > today ? dataLatest : today;
-      end = new Date(latest);
-      end.setDate(end.getDate() + (6 - end.getDay()));
-      start = new Date(end);
-      start.setDate(start.getDate() - 52 * 7 + 1);
-      start.setDate(start.getDate() - start.getDay());
-    }
+  function make(tag, className, text) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text != null) node.textContent = text;
+    return node;
+  }
 
-    const weeks = [];
-    const currentDate = new Date(start);
-    let currentWeek = [];
-    const monthPositions = [];
-    let lastMonth = -1;
+  // `first`..`last` are YYYY-MM-DD strings (compared as strings). The grid is
+  // squared off to whole weeks; the padding days outside the range are blank,
+  // not "no films": nothing was measured there. With `yearMarks`, each January
+  // is labelled with its year instead of "Jan".
+  function buildGrid(first, last, counts, yearMarks) {
+    const grid = make('div', 'heatmap-grid');
+    const day = new Date(first + 'T00:00:00');
+    day.setDate(day.getDate() - day.getDay());
+    const end = new Date(last + 'T00:00:00');
+    end.setDate(end.getDate() + (6 - end.getDay()));
 
-    while (currentDate <= end) {
-      const dayOfWeek = currentDate.getDay();
-      if (dayOfWeek === 0 && currentWeek.length > 0) {
-        weeks.push(currentWeek);
-        currentWeek = [];
+    const months = [];
+    let column = null;
+    let weeks = 0;
+    while (day <= end) {
+      if (day.getDay() === 0) {
+        column = make('div', 'heatmap-column');
+        grid.appendChild(column);
+        weeks++;
       }
-
-      const dateStr = formatLocalDate(currentDate);
-      const count = counts[dateStr] || 0;
-
-      // Track month boundaries
-      const month = currentDate.getMonth();
-      if (month !== lastMonth) {
-        monthPositions.push({
-          weekIndex: weeks.length,
-          label: currentDate.toLocaleDateString('en-US', { month: 'short' }),
-        });
-        lastMonth = month;
-      }
-
-      currentWeek.push({ date: dateStr, count, dayOfWeek });
-      currentDate.setDate(currentDate.getDate() + 1);
-    }
-    if (currentWeek.length > 0) weeks.push(currentWeek);
-
-    // Publish week count to CSS so both grids (.heatmap-grid and
-    // .heatmap-month-labels) size themselves to `repeat(N, minmax(10px, 1fr))`.
-    container.style.setProperty('--heatmap-weeks', weeks.length);
-    if (monthLabels) {
-      monthLabels.style.setProperty('--heatmap-weeks', weeks.length);
-    }
-
-    // Render month labels
-    if (monthLabels) {
-      monthLabels.innerHTML = '';
-      let prevWeekIdx = -2;
-      for (const mp of monthPositions) {
-        // Only render if there's space (at least 3 weeks apart)
-        if (mp.weekIndex - prevWeekIdx < 3) continue;
-        const span = document.createElement('span');
-        span.className = 'heatmap-month-label';
-        span.textContent = mp.label;
-        span.style.gridColumn = mp.weekIndex + 1;
-        monthLabels.appendChild(span);
-        prevWeekIdx = mp.weekIndex;
-      }
-    }
-
-    // Render grid
-    container.innerHTML = '';
-    for (const week of weeks) {
-      const col = document.createElement('div');
-      col.className = 'heatmap-column';
-
-      // Pad the first week if it doesn't start on Sunday
-      if (week === weeks[0]) {
-        for (let i = 0; i < week[0].dayOfWeek; i++) {
-          const empty = document.createElement('div');
-          empty.className = 'heatmap-cell';
-          empty.style.visibility = 'hidden';
-          col.appendChild(empty);
+      const cell = make('div', 'heatmap-cell');
+      const dateStr = formatLocalDate(day);
+      if (dateStr < first || dateStr > last) {
+        cell.classList.add('is-blank');
+      } else {
+        if (day.getDate() === 1) {
+          const isYear = yearMarks && day.getMonth() === 0;
+          months.push({
+            weekIndex: weeks - 1,
+            isYear,
+            label: isYear ? String(day.getFullYear()) : day.toLocaleDateString('en-US', { month: 'short' }),
+          });
         }
-      }
-
-      for (const day of week) {
-        const cell = document.createElement('div');
-        cell.className = 'heatmap-cell';
-        if (day.count > 0) {
-          cell.setAttribute('data-count', Math.min(day.count, 6));
-        }
-
-        const dateObj = new Date(day.date + 'T00:00:00');
-        const dateLabel = dateObj.toLocaleDateString('en-US', {
+        const count = counts[dateStr] || 0;
+        if (count > 0) cell.dataset.count = Math.min(count, HEATMAP_TOP_STEP);
+        const dateLabel = day.toLocaleDateString('en-US', {
           month: 'short', day: 'numeric', year: 'numeric',
         });
         // Read by the shared tooltip (see bindHeatmapTooltip).
-        cell.dataset.tip = day.count > 0
-          ? `${day.count} film${day.count > 1 ? 's' : ''} on ${dateLabel}`
+        cell.dataset.tip = count > 0
+          ? `${count} film${count > 1 ? 's' : ''} on ${dateLabel}`
           : `No films on ${dateLabel}`;
-        col.appendChild(cell);
       }
-      container.appendChild(col);
+      column.appendChild(cell);
+      day.setDate(day.getDate() + 1);
+    }
+    return { grid, weeks, months };
+  }
+
+  // options: { scope: 'year', year, lastDay }
+  //       or { scope: 'lifetime', firstYear, omitted, lastDay }
+  // Days after `lastDay` (today) are never drawn.
+  function renderHeatmap(heatmapData, options) {
+    const body = document.getElementById('heatmap-body');
+    const monthLabels = document.getElementById('heatmap-months');
+    const note = document.getElementById('heatmap-note');
+    if (!body) return;
+    bindHeatmapTooltip(body);
+    hideHeatmapTooltip();
+
+    const counts = {};
+    for (const d of heatmapData) counts[d.date] = d.count;
+
+    const lifetime = options.scope !== 'year';
+    const first = `${lifetime ? options.firstYear : options.year}-01-01`;
+    const yearEnd = `${options.year}-12-31`;
+    const last = lifetime || yearEnd > options.lastDay ? options.lastDay : yearEnd;
+    const built = buildGrid(first, last, counts, lifetime);
+
+    const row = make('div', 'heatmap-container');
+    const labels = make('div', 'heatmap-labels');
+    for (const label of WEEKDAY_LABELS) labels.appendChild(make('div', 'heatmap-label', label));
+    row.appendChild(labels);
+    row.appendChild(built.grid);
+    body.replaceChildren(row);
+
+    if (monthLabels) {
+      monthLabels.innerHTML = '';
+      for (const mp of built.months) {
+        const span = make('span', `heatmap-month-label${mp.isYear ? ' is-year' : ''}`, mp.label);
+        span.style.gridColumn = mp.weekIndex + 1;
+        monthLabels.appendChild(span);
+      }
+    }
+
+    // .heatmap-wrapper scrolls; .heatmap-track inside it is `--heatmap-span`
+    // times as wide, so HEATMAP_VISIBLE_WEEKS columns fill the visible width
+    // whether the grid holds one year or seven.
+    const wrapper = body.closest('.heatmap-wrapper');
+    if (wrapper) {
+      wrapper.style.setProperty('--heatmap-weeks', built.weeks);
+      wrapper.style.setProperty('--heatmap-span', Math.max(1, built.weeks / HEATMAP_VISIBLE_WEEKS));
+      // Lifetime opens on the most recent weeks. Deferred a frame: on first
+      // load the dashboard is still `hidden` here and has no width to scroll.
+      requestAnimationFrame(() => { wrapper.scrollLeft = lifetime ? wrapper.scrollWidth : 0; });
+    }
+
+    if (note) {
+      const parts = [];
+      if (lifetime && built.weeks > HEATMAP_VISIBLE_WEEKS) {
+        parts.push(`Opens on the most recent weeks. Scroll left for earlier, back to ${options.firstYear}.`);
+        const omitted = options.omitted;
+        if (omitted && omitted.logs > 0) {
+          const when = omitted.first === omitted.last ? omitted.first : `${omitted.first}–${omitted.last}`;
+          parts.push(`${omitted.logs} log${omitted.logs === 1 ? '' : 's'} from ${when} not drawn.`);
+        }
+      }
+      note.textContent = parts.join(' ');
+      note.hidden = !parts.length;
     }
   }
 
@@ -580,9 +588,9 @@
   // Contact form + toast live in guestbook.js, shared with the rolodex page.
 
   // Per-year switching: re-render cards/heatmap/charts/rewatched/highest from a slice
-  function renderTimeSlice(slice, dateRange, options) {
+  function renderTimeSlice(slice, options) {
     renderStatCards(slice);
-    renderHeatmap(slice.heatmapData || [], dateRange, options);
+    renderHeatmap(slice.heatmapData || [], options);
     renderRatingChart(slice.ratingDistribution || {});
     renderDecadeChart(slice.filmYearDistribution || {});
     renderRewatched(slice.mostRewatched || []);
@@ -599,6 +607,24 @@
     const values = ['lifetime', ...years];
     const labelFor = v => v === 'lifetime' ? 'Lifetime' : v;
 
+    // Heatmap inputs that don't change with the selection. The grid runs to
+    // today even when the cron is behind (empty cells, not a truncated grid)
+    // and never past it. Date strings compare as strings.
+    const today = formatLocalDate(new Date());
+    const dataLatest = (stats.dateRange && stats.dateRange.latest) || '';
+    const lastDay = dataLatest > today ? dataLatest : today;
+    const isDense = y => (stats.byYear[y].totalWatched || 0) >= SPARSE_YEAR_LOGS;
+    // The Lifetime strip starts at the first non-sparse year; anything logged
+    // before it is counted in the caption instead of stretching the strip.
+    const ascending = years.slice().sort();
+    const firstYear = ascending.find(isDense) || ascending[0];
+    const sparseYears = ascending.filter(y => y < firstYear);
+    const omitted = {
+      logs: sparseYears.reduce((sum, y) => sum + (stats.byYear[y].totalWatched || 0), 0),
+      first: sparseYears[0],
+      last: sparseYears[sparseYears.length - 1],
+    };
+
     if (select) {
       select.innerHTML = values.map(v => `<option value="${v}">${labelFor(v)}</option>`).join('');
     }
@@ -611,13 +637,10 @@
     function activate(value) {
       const isLifetime = value === 'lifetime';
       const slice = isLifetime ? stats : stats.byYear[value];
-      const dateRange = isLifetime
-        ? stats.dateRange
-        : { earliest: `${value}-01-01`, latest: `${value}-12-31` };
       const options = isLifetime
-        ? { scope: 'lifetime' }
-        : { scope: 'year', year: Number(value) };
-      renderTimeSlice(slice, dateRange, options);
+        ? { scope: 'lifetime', firstYear, omitted, lastDay }
+        : { scope: 'year', year: Number(value), lastDay };
+      renderTimeSlice(slice, options);
       if (summary) {
         summary.textContent = isLifetime
           ? `${stats.dateRange.earliest} – ${stats.dateRange.latest}`

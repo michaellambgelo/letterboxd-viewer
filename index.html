@@ -18,7 +18,7 @@
 	<meta name="twitter:card" content="summary_large_image" />
 	<link rel="icon" type="image/svg+xml" href="assets/images/letterboxd-decal-dots-rgb.svg" />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" />
-	<link rel="stylesheet" href="assets/css/dashboard.css?v=2026-11-22a" />
+	<link rel="stylesheet" href="assets/css/dashboard.css?v=2026-12-06a" />
 	<link rel="stylesheet" href="assets/css/fontawesome-all.min.css" />
 	<script>
 		(function () {
@@ -133,29 +133,22 @@
 					<!-- Heatmap -->
 					<section class="dashboard-section">
 						<h2 class="section-title">Watching Activity</h2>
-						<div class="heatmap-wrapper">
-							<div id="heatmap-months" class="heatmap-month-labels"></div>
-							<div class="heatmap-container">
-								<div class="heatmap-labels">
-									<div class="heatmap-label"></div>
-									<div class="heatmap-label">Mon</div>
-									<div class="heatmap-label"></div>
-									<div class="heatmap-label">Wed</div>
-									<div class="heatmap-label"></div>
-									<div class="heatmap-label">Fri</div>
-									<div class="heatmap-label"></div>
-								</div>
-								<div id="heatmap-grid" class="heatmap-grid"></div>
+						<p class="heatmap-note" id="heatmap-note" hidden></p>
+						<!-- Scrolls sideways: Lifetime is several years wide. tabindex so keys can scroll it. -->
+						<div class="heatmap-wrapper" tabindex="0" role="group" aria-label="Films watched per day">
+							<div class="heatmap-track">
+								<div id="heatmap-months" class="heatmap-month-labels"></div>
+								<div id="heatmap-body"></div>
 							</div>
-							<div class="heatmap-legend">
-								<span>Less</span>
-								<div class="heatmap-legend-cell" style="background: var(--bg-tertiary)"></div>
-								<div class="heatmap-legend-cell" style="background: #1b4332"></div>
-								<div class="heatmap-legend-cell" style="background: #2d6a4f"></div>
-								<div class="heatmap-legend-cell" style="background: #40916c"></div>
-								<div class="heatmap-legend-cell" style="background: #52b788"></div>
-								<span>More</span>
-							</div>
+						</div>
+						<!-- Swatches reuse the cells' own data-count colours -->
+						<div class="heatmap-legend">
+							<span class="heatmap-legend-title">Films per day</span>
+							<span class="heatmap-legend-step"><span class="heatmap-cell heatmap-legend-cell"></span>0</span>
+							<span class="heatmap-legend-step"><span class="heatmap-cell heatmap-legend-cell" data-count="1"></span>1</span>
+							<span class="heatmap-legend-step"><span class="heatmap-cell heatmap-legend-cell" data-count="2"></span>2</span>
+							<span class="heatmap-legend-step"><span class="heatmap-cell heatmap-legend-cell" data-count="3"></span>3</span>
+							<span class="heatmap-legend-step"><span class="heatmap-cell heatmap-legend-cell" data-count="4"></span>4+</span>
 						</div>
 					</section>
 
@@ -287,6 +280,6 @@
 	<script src="assets/js/nav.js?v=2026-11-03c"></script>
 	<script src="assets/js/guestbook.js?v=2026-08-06b"></script>
 	<script src="assets/js/boxd-callout.js?v=2026-11-04a"></script>
-	<script src="assets/js/dashboard.js?v=2026-11-22a"></script>
+	<script src="assets/js/dashboard.js?v=2026-12-06a"></script>
 </body>
 </html>

@@ -107,7 +107,8 @@ The frontend reads only these top-level keys (see `compute_stats.py` and `dashbo
   python3 scripts/compute_stats.py
   ```
 - **Serving locally:** `npx serve -l 8000 .` from the repo root. Not `python3 -m http.server`: it doesn't resolve extension-less paths, so the nav links (`rolodex`, `network`, `tags`) 404. Port 8000 is the one the Worker's `ALLOWED_ORIGINS` permits for the live layer.
-- **Heatmap end-date anchor:** `dashboard.js` renders a 52-week window ending on the later of `dateRange.latest` or today. This means even if the cron falls behind, the grid still extends to the current week (with empty cells for missing data) rather than truncating at the last data point.
+- **Heatmap layout:** `dashboard.js` draws one grid of week columns (`buildGrid`). A selected year is that calendar year. **Lifetime is one continuous strip** from Jan 1 of the first year with 50+ logs (`SPARSE_YEAR_LOGS`, the Rewatches page's "sparse" threshold) to today, inside the sideways-scrolling `.heatmap-wrapper`: it opens scrolled to the right, so the most recent 53 weeks show at the same cell size as a year, and each January in the month row carries its year. The caption counts the logs in the years left off. `.heatmap-track` is `--heatmap-span` times the visible width (weeks drawn / 53); its `min-width` must keep covering the grid's 10px columns or the pinned (sticky) weekday labels scroll away on phones. Padding days outside the range are blank (`.is-blank`), not zero, and nothing is drawn after "today": the later of `dateRange.latest` and the browser's date, so a late cron shows empty cells up to the current week rather than a truncated grid. A per-year stack (seven grids, ~750px) was tried on 2026-12-06 and dropped as too much.
+- **Heatmap colour scale tops out at 4** (`HEATMAP_TOP_STEP`): the legend in `index.html` labels the steps 0, 1, 2, 3, 4+ and its swatches are `.heatmap-cell[data-count]` elements, so the colours live only in the CSS rules. Change the step count in all three places together.
 - **Heatmap dates are local-time strings** (`formatLocalDate()`), never `toISOString()`: the UTC conversion shifted cells by a day for anyone east of Greenwich (fixed in 49453cf).
 - **Cron health matters:** if the workflow stops successfully committing updated `data/stats.json` and `data/viewing_history.json`, the site goes stale silently. When investigating "missing recent data", first check `gh run list --workflow=download-data-and-assets.yml` — the data is almost always the problem, not the frontend.
 - **Refreshing the archive:** export from Letterboxd, drop the new `letterboxd-michaellamb-YYYY-MM-DD-HH-MM-utc/` folder under `data/archive/`, optionally delete the older one, and re-run `extract_history.py` + `compute_stats.py`. The loader picks the lexicographically newest folder.
@@ -331,8 +332,14 @@ goes stale silently).
   ticks outside the year are dimmed. The definitions block, the by-year bars and
   the undiaried list are lifetime only (watched.csv has no dates) and labelled.
   Clicking a year's bar selects it; clicking it again returns to lifetime.
-- **Date strips** span `dateRange.earliest` to `latest` from the data (2017),
-  not 2020, so the sparse early diary rows don't fall off the left. Blue tick =
+- **Date strips** have a broken time axis (`buildScale()` / `pos()`): linear
+  from Jan 1 of the first year with 50+ logs (2020) to `dateRange.latest`, with
+  everything earlier (back to `dateRange.earliest`, 2007) compressed into a
+  shaded slot in the first 10% of the strip (`PRE_SLOT`, mirrored by
+  `.rw-strip.has-break` in the CSS). A fully linear axis gave two thirds of
+  every strip to under 50 logs; dropping the early rows would hide them. The
+  sticky axis labels the slot "≤’19" and each year at its Jan 1; the note above
+  the list explains the slot, since the axis is hidden on narrow screens. Blue tick =
   first watch, green = rewatch. **Each tick links to that diary entry**, and each
   row has an "N diary entries" disclosure listing every entry (date, rewatch,
   stars, review flag), newest first. The links are the per-entry URLs already in

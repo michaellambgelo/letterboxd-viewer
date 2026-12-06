@@ -19,7 +19,32 @@
   const plural = (n, one, many) => `${fmt(n)} ${n === 1 ? one : many || one + 's'}`;
 
   let data = null;
-  let scale = null; // { start, span } in ms for the date strips
+  // Date-strip scale, in ms. Linear from `cut` to `end` across most of the
+  // strip. When the diary has sparse early years, everything before `cut`
+  // (Jan 1 of the first year with SPARSE_LOGS logs) is compressed into the
+  // first PRE_SLOT percent, a shaded slot, so a handful of old logs
+  // don't push every other tick into the right third.
+  let scale = null; // { start, end, cut } — cut is null when nothing is compressed
+  const SPARSE_LOGS = 50;
+  const PRE_SLOT = 10;
+
+  function buildScale() {
+    const start = parseDay(data.dateRange.earliest);
+    const end = Math.max(parseDay(data.dateRange.latest), start + 86400000);
+    const firstDense = Object.keys(data.byYear).sort().find((y) => data.byYear[y].logs >= SPARSE_LOGS);
+    const cut = firstDense ? new Date(Number(firstDense), 0, 1).getTime() : null;
+    return { start, end, cut: cut && cut > start && cut < end ? cut : null };
+  }
+
+  // Position of a moment along the strip, 0–100.
+  function pos(t) {
+    if (scale.cut === null) return ((t - scale.start) / (scale.end - scale.start)) * 100;
+    if (t < scale.cut) {
+      // Stop short of the slot's edge so an old tick never sits on it.
+      return ((t - scale.start) / (scale.cut - scale.start)) * (PRE_SLOT - 2);
+    }
+    return PRE_SLOT + ((t - scale.cut) / (scale.end - scale.cut)) * (100 - PRE_SLOT);
+  }
 
   function parseDay(d) {
     const [y, m, day] = d.split('-').map(Number);
@@ -102,7 +127,7 @@
     $('rw-years').innerHTML = years.map((year) => {
       const y = data.byYear[year];
       const share = pct(y.rewatchLogs, y.logs);
-      const sparse = y.logs < 50;
+      const sparse = y.logs < SPARSE_LOGS;
       return `<li>
         <button type="button" class="rw-year-row${year === selected ? ' active' : ''}${sparse ? ' sparse' : ''}"
           data-year="${year}" aria-pressed="${year === selected}">
@@ -133,7 +158,7 @@
   // One tick per diary entry, each a link to that entry on Letterboxd.
   function strip(film, year) {
     const ticks = film.watches.map((w) => {
-      const left = ((parseDay(w.date) - scale.start) / scale.span) * 100;
+      const left = pos(parseDay(w.date));
       const cls = ['rw-tick', w.rewatch ? 'rw' : 'first'];
       if (year !== 'lifetime' && !w.date.startsWith(year)) cls.push('dim');
       const label = `${longDate(w.date)}${w.rewatch ? ' (rewatch)' : ''}`;
@@ -142,7 +167,7 @@
         ? `<a class="${cls.join(' ')}" style="left:${left.toFixed(2)}%" href="${escapeHtml(href)}" target="_blank" rel="noopener" title="${escapeHtml(label)}" aria-label="${escapeHtml(film.filmTitle + ', ' + label)}"></a>`
         : `<span class="${cls.join(' ')}" style="left:${left.toFixed(2)}%" title="${escapeHtml(label)}"></span>`;
     }).join('');
-    return `<span class="rw-strip">${ticks}</span>`;
+    return `<span class="rw-strip${scale.cut === null ? '' : ' has-break'}">${ticks}</span>`;
   }
 
   // Every diary entry for the film, newest first, each linking to that entry.
@@ -187,14 +212,28 @@
   }
 
   function axis() {
+    // Each label starts at its year's Jan 1 (the mark's left edge is the
+    // boundary), so the compressed slot's label has the slot to itself.
     const startYear = new Date(scale.start).getFullYear();
-    const endYear = new Date(scale.start + scale.span).getFullYear();
+    const endYear = new Date(scale.end).getFullYear();
+    const cutYear = scale.cut === null ? null : new Date(scale.cut).getFullYear();
     let marks = '';
-    for (let y = startYear + 1; y <= endYear; y++) {
-      const left = ((new Date(y, 0, 1).getTime() - scale.start) / scale.span) * 100;
-      marks += `<span class="rw-axis-mark" style="left:${left.toFixed(2)}%">${String(y).slice(2)}</span>`;
+    if (cutYear !== null) {
+      marks += `<span class="rw-axis-mark rw-axis-pre" style="left:0" title="${startYear}–${cutYear - 1}, compressed">≤’${String(cutYear - 1).slice(2)}</span>`;
     }
-    return `<div class="rw-axis" aria-hidden="true"><span></span><span></span><span class="rw-strip rw-axis-strip">${marks}</span></div>`;
+    for (let y = cutYear === null ? startYear + 1 : cutYear; y <= endYear; y++) {
+      const left = pos(new Date(y, 0, 1).getTime());
+      marks += `<span class="rw-axis-mark" style="left:${left.toFixed(2)}%">’${String(y).slice(2)}</span>`;
+    }
+    return `<div class="rw-axis" aria-hidden="true"><span></span><span></span><span class="rw-strip rw-axis-strip${cutYear === null ? '' : ' has-break'}">${marks}</span></div>`;
+  }
+
+  // Says what the shaded slot on every strip means; the axis that labels it is
+  // hidden on narrow screens.
+  function breakNote() {
+    if (scale.cut === null) return '';
+    const cutYear = new Date(scale.cut).getFullYear();
+    return ` The time axis starts in ${cutYear}; the few logs before that sit in the shaded slot at the left of each strip, not to scale.`;
   }
 
   function renderFilms(year) {
@@ -203,8 +242,8 @@
     const countOf = (f) => (lifetime ? f.count : f.yearCount);
     $('rw-films-count').textContent = plural(films.length, 'film');
     $('rw-films-note').innerHTML = lifetime
-      ? 'Every film with two or more diary rows, then the films logged once as a rewatch. Grouped by number of logs; ties go to the most recent watch. Each tick is one diary entry and links to it: <span class="rw-key first"></span> first in diary, <span class="rw-key rw"></span> rewatch. Open a film\u2019s entries for every date, rating and review.'
-      : `Films with at least one rewatch logged in ${year}, grouped by that year's logs. Ticks and entries outside ${year} are dimmed: <span class="rw-key first"></span> first in diary, <span class="rw-key rw"></span> rewatch.`;
+      ? 'Every film with two or more diary rows, then the films logged once as a rewatch. Grouped by number of logs; ties go to the most recent watch. Each tick is one diary entry and links to it: <span class="rw-key first"></span> first in diary, <span class="rw-key rw"></span> rewatch. Open a film\u2019s entries for every date, rating and review.' + breakNote()
+      : `Films with at least one rewatch logged in ${year}, grouped by that year's logs. Ticks and entries outside ${year} are dimmed: <span class="rw-key first"></span> first in diary, <span class="rw-key rw"></span> rewatch.${breakNote()}`;
 
     const groups = [];
     for (const f of films) {
@@ -262,9 +301,7 @@
       console.error('rewatches.json', err);
       return;
     }
-    const start = parseDay(data.dateRange.earliest);
-    const end = Math.max(parseDay(data.dateRange.latest), start + 86400000);
-    scale = { start, span: end - start };
+    scale = buildScale();
 
     const select = $('rw-year');
     select.innerHTML = '<option value="lifetime">Lifetime</option>'
