@@ -1,6 +1,6 @@
 {
-  "totalWatched": 2767,
-  "uniqueFilms": 2249,
+  "totalWatched": 2768,
+  "uniqueFilms": 2250,
   "totalRewatches": 911,
   "averageRating": 3.88,
   "ratingDistribution": {
@@ -9,7 +9,7 @@
     "1.5": 32,
     "2.0": 114,
     "2.5": 135,
-    "3.0": 311,
+    "3.0": 312,
     "3.5": 396,
     "4.0": 579,
     "4.5": 405,
@@ -129,7 +129,7 @@
     "2026-09": 51,
     "2026-10": 46,
     "2026-11": 43,
-    "2026-12": 15
+    "2026-12": 16
   },
   "heatmapData": [
     {
@@ -6586,7 +6586,7 @@
     },
     {
       "date": "2026-12-06",
-      "count": 1
+      "count": 2
     }
   ],
   "filmYearDistribution": {
@@ -6601,7 +6601,7 @@
     "1990s": 176,
     "2000s": 288,
     "2010s": 770,
-    "2020s": 1276
+    "2020s": 1277
   },
   "mostRewatched": [
     {
@@ -6687,6 +6687,20 @@
       "link": "https://letterboxd.com/michaellamb/film/dallas-buyers-club/",
       "title": "Dallas Buyers Club, 2013 - ★★★★",
       "reviewText": "When Jennifer Garner took that hammer to the wall I felt that",
+      "tags": [],
+      "source": "rss"
+    },
+    {
+      "guid": "letterboxd-entry-1619495484",
+      "filmTitle": "Leave the World Behind",
+      "filmYear": 2023,
+      "watchedDate": "2026-12-06",
+      "memberRating": 3.0,
+      "rewatch": false,
+      "tmdbId": 726209,
+      "link": "https://letterboxd.com/michaellamb/film/leave-the-world-behind-2023/",
+      "title": "Leave the World Behind, 2023 - ★★★",
+      "reviewText": "seems experimental for Esmail, but I had a good time",
       "tags": [],
       "source": "rss"
     },
@@ -6939,20 +6953,6 @@
       "link": "https://letterboxd.com/michaellamb/film/wicker/",
       "title": "Wicker, 2026 - ★★★★★",
       "reviewText": "i loved it",
-      "tags": [],
-      "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1604425545",
-      "filmTitle": "Club Kid",
-      "filmYear": 2026,
-      "watchedDate": "2026-11-26",
-      "memberRating": 5.0,
-      "rewatch": false,
-      "tmdbId": 1585239,
-      "link": "https://letterboxd.com/michaellamb/film/club-kid/",
-      "title": "Club Kid, 2026 - ★★★★★",
-      "reviewText": "i thought this was a really personal movie and i'm glad i got to see it in a theater in Mississippi\n\ni've only been to NYC once and cannot really relate to Peter in many socioeconomic ways, but i watched him be changed by an idea and i love how he came to be a whole person for himself by the end.\n\nwatched with Bear on Thanksgiving Day",
       "tags": [],
       "source": "rss"
     }
@@ -15563,17 +15563,17 @@
       ]
     },
     "2026": {
-      "totalWatched": 369,
-      "uniqueFilms": 323,
+      "totalWatched": 370,
+      "uniqueFilms": 324,
       "totalRewatches": 131,
-      "averageRating": 3.94,
+      "averageRating": 3.93,
       "ratingDistribution": {
         "0.5": 2,
         "1.0": 5,
         "1.5": 5,
         "2.0": 12,
         "2.5": 21,
-        "3.0": 35,
+        "3.0": 36,
         "3.5": 46,
         "4.0": 76,
         "4.5": 70,
@@ -16439,7 +16439,7 @@
         },
         {
           "date": "2026-12-06",
-          "count": 1
+          "count": 2
         }
       ],
       "filmYearDistribution": {
@@ -16452,7 +16452,7 @@
         "1990s": 28,
         "2000s": 27,
         "2010s": 58,
-        "2020s": 216
+        "2020s": 217
       },
       "mostRewatched": [
         {
@@ -16638,7 +16638,7 @@
     "comedycentral": 1
   },
   "watchlist": {
-    "count": 1590,
+    "count": 1589,
     "oldestAdded": "2020-03-16",
     "newestAdded": "2026-11-19",
     "recentlyAdded": [
@@ -16703,7 +16703,7 @@
         "addedDate": "2026-11-01"
       }
     ],
-    "removedSinceExport": 5,
+    "removedSinceExport": 6,
     "snapshotDate": "2026-11-21",
     "snapshotSource": "letterboxd-michaellamb-2026-11-21-05-45-utc"
   },
