@@ -1,6 +1,6 @@
 {
-  "totalWatched": 2768,
-  "uniqueFilms": 2250,
+  "totalWatched": 2770,
+  "uniqueFilms": 2252,
   "totalRewatches": 911,
   "averageRating": 3.88,
   "ratingDistribution": {
@@ -9,11 +9,11 @@
     "1.5": 32,
     "2.0": 114,
     "2.5": 135,
-    "3.0": 312,
+    "3.0": 313,
     "3.5": 396,
     "4.0": 579,
     "4.5": 405,
-    "5.0": 624,
+    "5.0": 625,
     "unrated": 134
   },
   "filmsByMonth": {
@@ -129,7 +129,7 @@
     "2026-09": 51,
     "2026-10": 46,
     "2026-11": 43,
-    "2026-12": 16
+    "2026-12": 18
   },
   "heatmapData": [
     {
@@ -6587,6 +6587,10 @@
     {
       "date": "2026-12-06",
       "count": 2
+    },
+    {
+      "date": "2026-12-07",
+      "count": 2
     }
   ],
   "filmYearDistribution": {
@@ -6601,7 +6605,7 @@
     "1990s": 176,
     "2000s": 288,
     "2010s": 770,
-    "2020s": 1277
+    "2020s": 1279
   },
   "mostRewatched": [
     {
@@ -6676,6 +6680,34 @@
     }
   ],
   "recentActivity": [
+    {
+      "guid": "letterboxd-entry-1620889145",
+      "filmTitle": "Making LA BOLA NEGRA",
+      "filmYear": 2026,
+      "watchedDate": "2026-12-07",
+      "memberRating": 5.0,
+      "rewatch": false,
+      "tmdbId": 1858155,
+      "link": "https://letterboxd.com/michaellamb/film/making-la-bola-negra/",
+      "title": "Making LA BOLA NEGRA, 2026 - ★★★★★",
+      "reviewText": "",
+      "tags": [],
+      "source": "rss"
+    },
+    {
+      "guid": "letterboxd-entry-1620587467",
+      "filmTitle": "Gimme",
+      "filmYear": 2025,
+      "watchedDate": "2026-12-07",
+      "memberRating": 3.0,
+      "rewatch": false,
+      "tmdbId": 1505902,
+      "link": "https://letterboxd.com/michaellamb/film/gimme-2025/",
+      "title": "Gimme, 2025 - ★★★",
+      "reviewText": "",
+      "tags": [],
+      "source": "rss"
+    },
     {
       "guid": "letterboxd-entry-1619331852",
       "filmTitle": "Dallas Buyers Club",
@@ -6927,37 +6959,16 @@
       "reviewText": "Watched for movie club\n\nLindsay’s pick",
       "tags": [],
       "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1606263829",
-      "filmTitle": "Bugonia",
-      "filmYear": 2025,
-      "watchedDate": "2026-11-28",
-      "memberRating": 5.0,
-      "rewatch": true,
-      "tmdbId": 701387,
-      "link": "https://letterboxd.com/michaellamb/film/bugonia/3/",
-      "title": "Bugonia, 2025 - ★★★★★",
-      "reviewText": "",
-      "tags": [],
-      "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1603319779",
-      "filmTitle": "Wicker",
-      "filmYear": 2026,
-      "watchedDate": "2026-11-26",
-      "memberRating": 5.0,
-      "rewatch": false,
-      "tmdbId": 1195803,
-      "link": "https://letterboxd.com/michaellamb/film/wicker/",
-      "title": "Wicker, 2026 - ★★★★★",
-      "reviewText": "i loved it",
-      "tags": [],
-      "source": "rss"
     }
   ],
   "highestRated": [
+    {
+      "filmTitle": "Making LA BOLA NEGRA",
+      "filmYear": 2026,
+      "watchedDate": "2026-12-07",
+      "link": "https://letterboxd.com/michaellamb/film/making-la-bola-negra/",
+      "tmdbId": 1858155
+    },
     {
       "filmTitle": "All of Us Strangers",
       "filmYear": 2023,
@@ -8886,7 +8897,7 @@
   ],
   "dateRange": {
     "earliest": "2007-05-05",
-    "latest": "2026-12-06"
+    "latest": "2026-12-07"
   },
   "byYear": {
     "2007": {
@@ -15563,8 +15574,8 @@
       ]
     },
     "2026": {
-      "totalWatched": 370,
-      "uniqueFilms": 324,
+      "totalWatched": 372,
+      "uniqueFilms": 326,
       "totalRewatches": 131,
       "averageRating": 3.93,
       "ratingDistribution": {
@@ -15573,11 +15584,11 @@
         "1.5": 5,
         "2.0": 12,
         "2.5": 21,
-        "3.0": 36,
+        "3.0": 37,
         "3.5": 46,
         "4.0": 76,
         "4.5": 70,
-        "5.0": 90,
+        "5.0": 91,
         "unrated": 7
       },
       "heatmapData": [
@@ -16440,6 +16451,10 @@
         {
           "date": "2026-12-06",
           "count": 2
+        },
+        {
+          "date": "2026-12-07",
+          "count": 2
         }
       ],
       "filmYearDistribution": {
@@ -16452,7 +16467,7 @@
         "1990s": 28,
         "2000s": 27,
         "2010s": 58,
-        "2020s": 217
+        "2020s": 219
       },
       "mostRewatched": [
         {
@@ -16492,6 +16507,12 @@
         }
       ],
       "highestRated": [
+        {
+          "filmTitle": "Making LA BOLA NEGRA",
+          "filmYear": 2026,
+          "watchedDate": "2026-12-07",
+          "link": "https://letterboxd.com/michaellamb/film/making-la-bola-negra/"
+        },
         {
           "filmTitle": "All of Us Strangers",
           "filmYear": 2023,
@@ -16545,12 +16566,6 @@
           "filmYear": 2023,
           "watchedDate": "2026-11-21",
           "link": "https://letterboxd.com/michaellamb/film/oppenheimer-2023/17/"
-        },
-        {
-          "filmTitle": "Shrek",
-          "filmYear": 2001,
-          "watchedDate": "2026-11-18",
-          "link": "https://boxd.it/ho6Ewv"
         }
       ]
     }
