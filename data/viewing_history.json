@@ -1,5 +1,33 @@
 [
   {
+    "guid": "letterboxd-entry-1621737865",
+    "filmTitle": "Top Gun: Maverick",
+    "filmYear": 2022,
+    "watchedDate": "2026-12-08",
+    "memberRating": 4.5,
+    "rewatch": true,
+    "tmdbId": 361743,
+    "link": "https://letterboxd.com/michaellamb/film/top-gun-maverick/3/",
+    "title": "Top Gun: Maverick, 2022 - ★★★★½",
+    "reviewText": "ugh this made me realize my need for <em>Digger</em> on digital",
+    "tags": [],
+    "source": "rss"
+  },
+  {
+    "guid": "letterboxd-entry-1621666951",
+    "filmTitle": "Behemoth!",
+    "filmYear": 2026,
+    "watchedDate": "2026-12-08",
+    "memberRating": 4.0,
+    "rewatch": false,
+    "tmdbId": 1452168,
+    "link": "https://letterboxd.com/michaellamb/film/behemoth-2026/",
+    "title": "Behemoth!, 2026 - ★★★★",
+    "reviewText": "Initial reaction is very positive. I’d watch it again while it’s in theaters if anyone local wants company.\n\nReally good performances here",
+    "tags": [],
+    "source": "rss"
+  },
+  {
     "guid": "letterboxd-entry-1620889145",
     "filmTitle": "Making LA BOLA NEGRA",
     "filmYear": 2026,
