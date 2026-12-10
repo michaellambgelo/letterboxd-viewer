@@ -1,6 +1,6 @@
 {
-  "totalWatched": 2772,
-  "uniqueFilms": 2253,
+  "totalWatched": 2774,
+  "uniqueFilms": 2255,
   "totalRewatches": 912,
   "averageRating": 3.88,
   "ratingDistribution": {
@@ -9,9 +9,9 @@
     "1.5": 32,
     "2.0": 114,
     "2.5": 135,
-    "3.0": 313,
+    "3.0": 314,
     "3.5": 396,
-    "4.0": 580,
+    "4.0": 581,
     "4.5": 406,
     "5.0": 625,
     "unrated": 134
@@ -129,7 +129,7 @@
     "2026-09": 51,
     "2026-10": 46,
     "2026-11": 43,
-    "2026-12": 20
+    "2026-12": 22
   },
   "heatmapData": [
     {
@@ -6595,6 +6595,10 @@
     {
       "date": "2026-12-08",
       "count": 2
+    },
+    {
+      "date": "2026-12-09",
+      "count": 2
     }
   ],
   "filmYearDistribution": {
@@ -6609,7 +6613,7 @@
     "1990s": 176,
     "2000s": 288,
     "2010s": 770,
-    "2020s": 1281
+    "2020s": 1283
   },
   "mostRewatched": [
     {
@@ -6684,6 +6688,34 @@
     }
   ],
   "recentActivity": [
+    {
+      "guid": "letterboxd-entry-1623655710",
+      "filmTitle": "Fjord",
+      "filmYear": 2026,
+      "watchedDate": "2026-12-09",
+      "memberRating": 4.0,
+      "rewatch": false,
+      "tmdbId": 1401459,
+      "link": "https://letterboxd.com/michaellamb/film/fjord-2026/",
+      "title": "Fjord, 2026 - ★★★★",
+      "reviewText": "out of curiosity, i searched and found <a href=\"https://scrapsfromtheloft.com/movies/fjord-2026-transcript/\">11 uses of the word \"always\" in the transcript of the film's dialogue</a>\n\ncouldn't tell you what it means but i noticed that word being passed around between characters...\n\nwatched with Ryan",
+      "tags": [],
+      "source": "rss"
+    },
+    {
+      "guid": "letterboxd-entry-1623263575",
+      "filmTitle": "Your Attention Please",
+      "filmYear": 2026,
+      "watchedDate": "2026-12-09",
+      "memberRating": 3.0,
+      "rewatch": false,
+      "tmdbId": 1629373,
+      "link": "https://letterboxd.com/michaellamb/film/your-attention-please-2026/",
+      "title": "Your Attention Please, 2026 - ★★★",
+      "reviewText": "compelling narrative. a bit blind in some sections, but still delivers a cohesive understanding of the online environment which is destroying humanity and human connection. I love the animated sequences, very powerful stuff.\n\nTristan Harris wearing both a Casio on the left wrist and a smartwatch on the right is two-watch representation.\n\nI recently watched <em>Bugnoia</em> and kept thinking of this quote from Teddy:\n\n<blockquote>99.9% of what's called activism is really personal exhibitionism and brand maintenance in disguise.</blockquote>\n\nIt's a reductive and pessimistic view of humanity that leads Teddy to believe something like this, but I can only come away from this doc with the feeling that his views are in line with the people who profit from these platforms.\n\n<blockquote>In the end, it's only kindness that matters.</blockquote>\n\nMeta will be dismantled one day. May we all live to see it.",
+      "tags": [],
+      "source": "rss"
+    },
     {
       "guid": "letterboxd-entry-1621737865",
       "filmTitle": "Top Gun: Maverick",
@@ -6933,34 +6965,6 @@
       "link": "https://letterboxd.com/michaellamb/film/the-muppet-christmas-carol/1/",
       "title": "The Muppet Christmas Carol, 1992 - ★★★★★",
       "reviewText": "<i>It's all right, children. Life is made up of meetings and partings. That is the way of it. I am sure that we shall never forget [Michael Caine], or this first parting that there was among us.</i>",
-      "tags": [],
-      "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1611642960",
-      "filmTitle": "Babylon",
-      "filmYear": 2022,
-      "watchedDate": "2026-12-01",
-      "memberRating": 5.0,
-      "rewatch": true,
-      "tmdbId": 615777,
-      "link": "https://letterboxd.com/michaellamb/film/babylon-2022/6/",
-      "title": "Babylon, 2022 - ★★★★★",
-      "reviewText": "those last 8 minutes of runtime are the magic of the movies",
-      "tags": [],
-      "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1611637718",
-      "filmTitle": "Angst",
-      "filmYear": 2013,
-      "watchedDate": "2026-12-01",
-      "memberRating": 3.0,
-      "rewatch": false,
-      "tmdbId": 230089,
-      "link": "https://letterboxd.com/michaellamb/film/angst-2013/",
-      "title": "Angst, 2013 - ★★★",
-      "reviewText": "",
       "tags": [],
       "source": "rss"
     }
@@ -8901,7 +8905,7 @@
   ],
   "dateRange": {
     "earliest": "2007-05-05",
-    "latest": "2026-12-08"
+    "latest": "2026-12-09"
   },
   "byYear": {
     "2007": {
@@ -15578,19 +15582,19 @@
       ]
     },
     "2026": {
-      "totalWatched": 374,
-      "uniqueFilms": 328,
+      "totalWatched": 376,
+      "uniqueFilms": 330,
       "totalRewatches": 132,
-      "averageRating": 3.94,
+      "averageRating": 3.93,
       "ratingDistribution": {
         "0.5": 2,
         "1.0": 5,
         "1.5": 5,
         "2.0": 12,
         "2.5": 21,
-        "3.0": 37,
+        "3.0": 38,
         "3.5": 46,
-        "4.0": 77,
+        "4.0": 78,
         "4.5": 71,
         "5.0": 91,
         "unrated": 7
@@ -16463,6 +16467,10 @@
         {
           "date": "2026-12-08",
           "count": 2
+        },
+        {
+          "date": "2026-12-09",
+          "count": 2
         }
       ],
       "filmYearDistribution": {
@@ -16475,7 +16483,7 @@
         "1990s": 28,
         "2000s": 27,
         "2010s": 58,
-        "2020s": 221
+        "2020s": 223
       },
       "mostRewatched": [
         {
@@ -16661,7 +16669,7 @@
     "comedycentral": 1
   },
   "watchlist": {
-    "count": 1588,
+    "count": 1587,
     "oldestAdded": "2020-03-16",
     "newestAdded": "2026-11-19",
     "recentlyAdded": [
@@ -16726,7 +16734,7 @@
         "addedDate": "2026-11-01"
       }
     ],
-    "removedSinceExport": 7,
+    "removedSinceExport": 8,
     "snapshotDate": "2026-11-21",
     "snapshotSource": "letterboxd-michaellamb-2026-11-21-05-45-utc"
   },
