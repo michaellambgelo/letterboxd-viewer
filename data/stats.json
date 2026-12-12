@@ -1,7 +1,7 @@
 {
-  "totalWatched": 2779,
+  "totalWatched": 2782,
   "uniqueFilms": 2257,
-  "totalRewatches": 912,
+  "totalRewatches": 914,
   "averageRating": 3.88,
   "ratingDistribution": {
     "0.5": 11,
@@ -9,10 +9,10 @@
     "1.5": 32,
     "2.0": 114,
     "2.5": 137,
-    "3.0": 316,
+    "3.0": 317,
     "3.5": 396,
     "4.0": 582,
-    "4.5": 406,
+    "4.5": 408,
     "5.0": 625,
     "unrated": 134
   },
@@ -129,7 +129,7 @@
     "2026-09": 51,
     "2026-10": 46,
     "2026-11": 43,
-    "2026-12": 27
+    "2026-12": 30
   },
   "heatmapData": [
     {
@@ -6603,6 +6603,10 @@
     {
       "date": "2026-12-10",
       "count": 5
+    },
+    {
+      "date": "2026-12-11",
+      "count": 3
     }
   ],
   "filmYearDistribution": {
@@ -6616,8 +6620,8 @@
     "1980s": 93,
     "1990s": 176,
     "2000s": 290,
-    "2010s": 772,
-    "2020s": 1284
+    "2010s": 774,
+    "2020s": 1285
   },
   "mostRewatched": [
     {
@@ -6692,6 +6696,48 @@
     }
   ],
   "recentActivity": [
+    {
+      "guid": "letterboxd-entry-1626166730",
+      "filmTitle": "Shang-Chi and the Legend of the Ten Rings",
+      "filmYear": 2021,
+      "watchedDate": "2026-12-11",
+      "memberRating": 4.5,
+      "rewatch": true,
+      "tmdbId": 566525,
+      "link": "https://letterboxd.com/michaellamb/film/shang-chi-and-the-legend-of-the-ten-rings/1/",
+      "title": "Shang-Chi and the Legend of the Ten Rings, 2021 - ★★★★½",
+      "reviewText": "thinking about taking a break from this Doomsday Countdown marathon to watch <em>In The Mood For Love</em> and finally break in my Criterion Collection Blu-ray\n\nthis still slaps! this is my first rewatch since seeing it in theaters, and i'm glad to report it still evoked in me great love and feeling for the story. really excellent performances, in a world where non-white performances are not given such mainstream attention.\n\ni'm happy this is in the Doomsday Countdown playlist — it's such a good film on its own",
+      "tags": [],
+      "source": "rss"
+    },
+    {
+      "guid": "letterboxd-entry-1625856814",
+      "filmTitle": "Avengers: Endgame",
+      "filmYear": 2019,
+      "watchedDate": "2026-12-11",
+      "memberRating": 4.5,
+      "rewatch": true,
+      "tmdbId": 299534,
+      "link": "https://letterboxd.com/michaellamb/film/avengers-endgame/1/",
+      "title": "Avengers: Endgame, 2019 - ★★★★½",
+      "reviewText": "when Cap says, \"Avengers, assemble\" I did have tears in my eyes I must admit\n\nwatched the Encore edition",
+      "tags": [],
+      "source": "rss"
+    },
+    {
+      "guid": "letterboxd-entry-1625384591",
+      "filmTitle": "Avengers: Infinity War",
+      "filmYear": 2018,
+      "watchedDate": "2026-12-11",
+      "memberRating": 3.0,
+      "rewatch": false,
+      "tmdbId": 299536,
+      "link": "https://letterboxd.com/michaellamb/film/avengers-infinity-war/",
+      "title": "Avengers: Infinity War, 2018 - ★★★",
+      "reviewText": "",
+      "tags": [],
+      "source": "rss"
+    },
     {
       "guid": "letterboxd-entry-1625022921",
       "filmTitle": "The Avengers",
@@ -6927,48 +6973,6 @@
       "link": "https://letterboxd.com/michaellamb/film/elsinore/",
       "title": "Elsinore, 2026 - ★★★★",
       "reviewText": "i'm a sucker for anything that does Shakespeare well.\n\n4 stars for Andrew.\n4 stars for Olivia.\n4 stars for the story.\n\n2 stars for the camera because i needed more image and felt like i was only seeing half",
-      "tags": [],
-      "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1615209308",
-      "filmTitle": "CHÄIR",
-      "filmYear": 2025,
-      "watchedDate": "2026-12-04",
-      "memberRating": 2.0,
-      "rewatch": false,
-      "tmdbId": 1535058,
-      "link": "https://letterboxd.com/michaellamb/film/chair-2025/",
-      "title": "CHÄIR, 2025 - ★★",
-      "reviewText": "weird editing choices. the jokes were predictable and boring\n\n<a href=\"https://www.youtube.com/watch?v=bcwGUeyz0Ws\">CHÄIR | Horror Short Film | ALTER</a>",
-      "tags": [],
-      "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1613525298",
-      "filmTitle": "Black Mirror: The National Anthem",
-      "filmYear": 2011,
-      "watchedDate": "2026-12-03",
-      "memberRating": 4.0,
-      "rewatch": true,
-      "tmdbId": 495314,
-      "link": "https://letterboxd.com/michaellamb/film/black-mirror-the-national-anthem/1/",
-      "title": "Black Mirror: The National Anthem, 2011 - ★★★★",
-      "reviewText": "actually this is quite ingenious and my previous 3-star ratings were unkind simply because this wasn't so much sci-fi and is instead sci-fact\n\nalso i just re-subbed to Netflix so a <em>La Bola Negra</em> screening is imminent. what else should i watch? i may only be subbed for the month.",
-      "tags": [],
-      "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1614683939",
-      "filmTitle": "La Bola Negra",
-      "filmYear": 2026,
-      "watchedDate": "2026-12-03",
-      "memberRating": 5.0,
-      "rewatch": false,
-      "tmdbId": 1422041,
-      "link": "https://letterboxd.com/michaellamb/film/la-bola-negra/",
-      "title": "La Bola Negra, 2026 - ★★★★★",
-      "reviewText": "oh my god\n\nthis is epic and artful and 2026 really is the year of gay cinema\n\nmy gay ass crying on and off in the last hour of the runtime got my cat to come lay in my lap",
       "tags": [],
       "source": "rss"
     }
@@ -8909,7 +8913,7 @@
   ],
   "dateRange": {
     "earliest": "2007-05-05",
-    "latest": "2026-12-10"
+    "latest": "2026-12-11"
   },
   "byYear": {
     "2007": {
@@ -15586,9 +15590,9 @@
       ]
     },
     "2026": {
-      "totalWatched": 381,
-      "uniqueFilms": 335,
-      "totalRewatches": 132,
+      "totalWatched": 384,
+      "uniqueFilms": 338,
+      "totalRewatches": 134,
       "averageRating": 3.92,
       "ratingDistribution": {
         "0.5": 2,
@@ -15596,10 +15600,10 @@
         "1.5": 5,
         "2.0": 12,
         "2.5": 23,
-        "3.0": 40,
+        "3.0": 41,
         "3.5": 46,
         "4.0": 79,
-        "4.5": 71,
+        "4.5": 73,
         "5.0": 91,
         "unrated": 7
       },
@@ -16479,6 +16483,10 @@
         {
           "date": "2026-12-10",
           "count": 5
+        },
+        {
+          "date": "2026-12-11",
+          "count": 3
         }
       ],
       "filmYearDistribution": {
@@ -16490,8 +16498,8 @@
         "1980s": 12,
         "1990s": 28,
         "2000s": 29,
-        "2010s": 60,
-        "2020s": 224
+        "2010s": 62,
+        "2020s": 225
       },
       "mostRewatched": [
         {
