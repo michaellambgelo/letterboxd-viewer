@@ -1,14 +1,14 @@
 {
-  "totalWatched": 2782,
+  "totalWatched": 2783,
   "uniqueFilms": 2257,
-  "totalRewatches": 914,
+  "totalRewatches": 915,
   "averageRating": 3.88,
   "ratingDistribution": {
     "0.5": 11,
     "1.0": 26,
     "1.5": 32,
     "2.0": 114,
-    "2.5": 137,
+    "2.5": 138,
     "3.0": 317,
     "3.5": 396,
     "4.0": 582,
@@ -129,7 +129,7 @@
     "2026-09": 51,
     "2026-10": 46,
     "2026-11": 43,
-    "2026-12": 30
+    "2026-12": 31
   },
   "heatmapData": [
     {
@@ -6606,7 +6606,7 @@
     },
     {
       "date": "2026-12-11",
-      "count": 3
+      "count": 4
     }
   ],
   "filmYearDistribution": {
@@ -6621,7 +6621,7 @@
     "1990s": 176,
     "2000s": 290,
     "2010s": 774,
-    "2020s": 1285
+    "2020s": 1286
   },
   "mostRewatched": [
     {
@@ -6734,6 +6734,20 @@
       "tmdbId": 299536,
       "link": "https://letterboxd.com/michaellamb/film/avengers-infinity-war/",
       "title": "Avengers: Infinity War, 2018 - ★★★",
+      "reviewText": "",
+      "tags": [],
+      "source": "rss"
+    },
+    {
+      "guid": "letterboxd-entry-1626322835",
+      "filmTitle": "Spider-Man: No Way Home",
+      "filmYear": 2021,
+      "watchedDate": "2026-12-11",
+      "memberRating": 2.5,
+      "rewatch": true,
+      "tmdbId": 634649,
+      "link": "https://letterboxd.com/michaellamb/film/spider-man-no-way-home/3/",
+      "title": "Spider-Man: No Way Home, 2021 - ★★½",
       "reviewText": "",
       "tags": [],
       "source": "rss"
@@ -6959,20 +6973,6 @@
       "link": "https://letterboxd.com/michaellamb/film/it-helps/",
       "title": "It Helps, 2026 - ★★★★",
       "reviewText": "sick. needs an 80-minute feature and a library lore montage.\n<a href=\"https://www.youtube.com/watch?v=-7n33rxa38s\"><em>It Helps</em> - Horror Short Film</a>",
-      "tags": [],
-      "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1617309580",
-      "filmTitle": "Elsinore",
-      "filmYear": 2026,
-      "watchedDate": "2026-12-05",
-      "memberRating": 4.0,
-      "rewatch": false,
-      "tmdbId": 1599230,
-      "link": "https://letterboxd.com/michaellamb/film/elsinore/",
-      "title": "Elsinore, 2026 - ★★★★",
-      "reviewText": "i'm a sucker for anything that does Shakespeare well.\n\n4 stars for Andrew.\n4 stars for Olivia.\n4 stars for the story.\n\n2 stars for the camera because i needed more image and felt like i was only seeing half",
       "tags": [],
       "source": "rss"
     }
@@ -15590,16 +15590,16 @@
       ]
     },
     "2026": {
-      "totalWatched": 384,
-      "uniqueFilms": 338,
-      "totalRewatches": 134,
+      "totalWatched": 385,
+      "uniqueFilms": 339,
+      "totalRewatches": 135,
       "averageRating": 3.92,
       "ratingDistribution": {
         "0.5": 2,
         "1.0": 5,
         "1.5": 5,
         "2.0": 12,
-        "2.5": 23,
+        "2.5": 24,
         "3.0": 41,
         "3.5": 46,
         "4.0": 79,
@@ -16486,7 +16486,7 @@
         },
         {
           "date": "2026-12-11",
-          "count": 3
+          "count": 4
         }
       ],
       "filmYearDistribution": {
@@ -16499,7 +16499,7 @@
         "1990s": 28,
         "2000s": 29,
         "2010s": 62,
-        "2020s": 225
+        "2020s": 226
       },
       "mostRewatched": [
         {
