@@ -1,5 +1,33 @@
 [
   {
+    "guid": "letterboxd-entry-1628114320",
+    "filmTitle": "Captain America: Brave New World",
+    "filmYear": 2025,
+    "watchedDate": "2026-12-12",
+    "memberRating": 3.0,
+    "rewatch": false,
+    "tmdbId": 822119,
+    "link": "https://letterboxd.com/michaellamb/film/captain-america-brave-new-world/",
+    "title": "Captain America: Brave New World, 2025 - ★★★ (contains spoilers)",
+    "reviewText": "men in uniform",
+    "tags": [],
+    "source": "rss"
+  },
+  {
+    "guid": "letterboxd-entry-1627311909",
+    "filmTitle": "Black Panther: Wakanda Forever",
+    "filmYear": 2022,
+    "watchedDate": "2026-12-12",
+    "memberRating": 4.5,
+    "rewatch": true,
+    "tmdbId": 505642,
+    "link": "https://letterboxd.com/michaellamb/film/black-panther-wakanda-forever/1/",
+    "title": "Black Panther: Wakanda Forever, 2022 - ★★★★½",
+    "reviewText": "does Namor show up in <em>Doomsday</em>?\n\nI have 5 more films in the \"Countdown to Doomsday\" marathon",
+    "tags": [],
+    "source": "rss"
+  },
+  {
     "guid": "letterboxd-entry-1626166730",
     "filmTitle": "Shang-Chi and the Legend of the Ten Rings",
     "filmYear": 2021,
