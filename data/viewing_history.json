@@ -1,5 +1,33 @@
 [
   {
+    "guid": "letterboxd-entry-1631012352",
+    "filmTitle": "Thunderbolts*",
+    "filmYear": 2025,
+    "watchedDate": "2026-12-14",
+    "memberRating": 4.0,
+    "rewatch": true,
+    "tmdbId": 986056,
+    "link": "https://letterboxd.com/michaellamb/film/thunderbolts/1/",
+    "title": "Thunderbolts*, 2025 - ★★★★",
+    "reviewText": "this has heart.\n\nkeeping my fingers crossed that <em>Doomsday</em> has even half of what this story does",
+    "tags": [],
+    "source": "rss"
+  },
+  {
+    "guid": "letterboxd-entry-1630733998",
+    "filmTitle": "Behemoth!",
+    "filmYear": 2026,
+    "watchedDate": "2026-12-14",
+    "memberRating": 4.0,
+    "rewatch": true,
+    "tmdbId": 1452168,
+    "link": "https://letterboxd.com/michaellamb/film/behemoth-2026/1/",
+    "title": "Behemoth!, 2026 - ★★★★",
+    "reviewText": "Really wonderful\n\nWatched with Jon Nolan",
+    "tags": [],
+    "source": "rss"
+  },
+  {
     "guid": "letterboxd-entry-1629459250",
     "filmTitle": "Rumble in the Bronx",
     "filmYear": 1995,
@@ -38,6 +66,20 @@
     "link": "https://letterboxd.com/michaellamb/film/deadpool-wolverine/",
     "title": "Deadpool & Wolverine, 2024 - ★★★½ (contains spoilers)",
     "reviewText": "Peterpool is so sexy",
+    "tags": [],
+    "source": "rss"
+  },
+  {
+    "guid": "letterboxd-entry-1629841552",
+    "filmTitle": "Doctor Strange in the Multiverse of Madness",
+    "filmYear": 2022,
+    "watchedDate": "2026-12-13",
+    "memberRating": 3.0,
+    "rewatch": true,
+    "tmdbId": 453395,
+    "link": "https://letterboxd.com/michaellamb/film/doctor-strange-in-the-multiverse-of-madness/1/",
+    "title": "Doctor Strange in the Multiverse of Madness, 2022 - ★★★",
+    "reviewText": "yeah, i remember every second of this movie and thought rewatching it would be a bit of a chore. not so much -- i thought it was still pretty entertaining, visually.\n\nit broke my heart to see Patrick Stewart as Professor X get killed again... RIP my king",
     "tags": [],
     "source": "rss"
   },

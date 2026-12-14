@@ -1,7 +1,7 @@
 {
-  "totalWatched": 2788,
+  "totalWatched": 2791,
   "uniqueFilms": 2261,
-  "totalRewatches": 916,
+  "totalRewatches": 919,
   "averageRating": 3.88,
   "ratingDistribution": {
     "0.5": 11,
@@ -9,9 +9,9 @@
     "1.5": 32,
     "2.0": 114,
     "2.5": 138,
-    "3.0": 318,
+    "3.0": 319,
     "3.5": 398,
-    "4.0": 582,
+    "4.0": 584,
     "4.5": 410,
     "5.0": 625,
     "unrated": 134
@@ -129,7 +129,7 @@
     "2026-09": 51,
     "2026-10": 46,
     "2026-11": 43,
-    "2026-12": 36
+    "2026-12": 39
   },
   "heatmapData": [
     {
@@ -6614,7 +6614,11 @@
     },
     {
       "date": "2026-12-13",
-      "count": 3
+      "count": 4
+    },
+    {
+      "date": "2026-12-14",
+      "count": 2
     }
   ],
   "filmYearDistribution": {
@@ -6629,7 +6633,7 @@
     "1990s": 177,
     "2000s": 290,
     "2010s": 774,
-    "2020s": 1289
+    "2020s": 1292
   },
   "mostRewatched": [
     {
@@ -6705,6 +6709,34 @@
   ],
   "recentActivity": [
     {
+      "guid": "letterboxd-entry-1631012352",
+      "filmTitle": "Thunderbolts*",
+      "filmYear": 2025,
+      "watchedDate": "2026-12-14",
+      "memberRating": 4.0,
+      "rewatch": true,
+      "tmdbId": 986056,
+      "link": "https://letterboxd.com/michaellamb/film/thunderbolts/1/",
+      "title": "Thunderbolts*, 2025 - ★★★★",
+      "reviewText": "this has heart.\n\nkeeping my fingers crossed that <em>Doomsday</em> has even half of what this story does",
+      "tags": [],
+      "source": "rss"
+    },
+    {
+      "guid": "letterboxd-entry-1630733998",
+      "filmTitle": "Behemoth!",
+      "filmYear": 2026,
+      "watchedDate": "2026-12-14",
+      "memberRating": 4.0,
+      "rewatch": true,
+      "tmdbId": 1452168,
+      "link": "https://letterboxd.com/michaellamb/film/behemoth-2026/1/",
+      "title": "Behemoth!, 2026 - ★★★★",
+      "reviewText": "Really wonderful\n\nWatched with Jon Nolan",
+      "tags": [],
+      "source": "rss"
+    },
+    {
       "guid": "letterboxd-entry-1629459250",
       "filmTitle": "Rumble in the Bronx",
       "filmYear": 1995,
@@ -6743,6 +6775,20 @@
       "link": "https://letterboxd.com/michaellamb/film/deadpool-wolverine/",
       "title": "Deadpool & Wolverine, 2024 - ★★★½ (contains spoilers)",
       "reviewText": "Peterpool is so sexy",
+      "tags": [],
+      "source": "rss"
+    },
+    {
+      "guid": "letterboxd-entry-1629841552",
+      "filmTitle": "Doctor Strange in the Multiverse of Madness",
+      "filmYear": 2022,
+      "watchedDate": "2026-12-13",
+      "memberRating": 3.0,
+      "rewatch": true,
+      "tmdbId": 453395,
+      "link": "https://letterboxd.com/michaellamb/film/doctor-strange-in-the-multiverse-of-madness/1/",
+      "title": "Doctor Strange in the Multiverse of Madness, 2022 - ★★★",
+      "reviewText": "yeah, i remember every second of this movie and thought rewatching it would be a bit of a chore. not so much -- i thought it was still pretty entertaining, visually.\n\nit broke my heart to see Patrick Stewart as Professor X get killed again... RIP my king",
       "tags": [],
       "source": "rss"
     },
@@ -6939,48 +6985,6 @@
       "link": "https://letterboxd.com/michaellamb/film/top-gun-maverick/3/",
       "title": "Top Gun: Maverick, 2022 - ★★★★½",
       "reviewText": "ugh this made me realize my need for <em>Digger</em> on digital",
-      "tags": [],
-      "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1621666951",
-      "filmTitle": "Behemoth!",
-      "filmYear": 2026,
-      "watchedDate": "2026-12-08",
-      "memberRating": 4.0,
-      "rewatch": false,
-      "tmdbId": 1452168,
-      "link": "https://letterboxd.com/michaellamb/film/behemoth-2026/",
-      "title": "Behemoth!, 2026 - ★★★★",
-      "reviewText": "Initial reaction is very positive. I’d watch it again while it’s in theaters if anyone local wants company.\n\nReally good performances here",
-      "tags": [],
-      "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1620889145",
-      "filmTitle": "Making LA BOLA NEGRA",
-      "filmYear": 2026,
-      "watchedDate": "2026-12-07",
-      "memberRating": 5.0,
-      "rewatch": false,
-      "tmdbId": 1858155,
-      "link": "https://letterboxd.com/michaellamb/film/making-la-bola-negra/",
-      "title": "Making LA BOLA NEGRA, 2026 - ★★★★★",
-      "reviewText": "",
-      "tags": [],
-      "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1620587467",
-      "filmTitle": "Gimme",
-      "filmYear": 2025,
-      "watchedDate": "2026-12-07",
-      "memberRating": 3.0,
-      "rewatch": false,
-      "tmdbId": 1505902,
-      "link": "https://letterboxd.com/michaellamb/film/gimme-2025/",
-      "title": "Gimme, 2025 - ★★★",
-      "reviewText": "",
       "tags": [],
       "source": "rss"
     }
@@ -8921,7 +8925,7 @@
   ],
   "dateRange": {
     "earliest": "2007-05-05",
-    "latest": "2026-12-13"
+    "latest": "2026-12-14"
   },
   "byYear": {
     "2007": {
@@ -15598,19 +15602,19 @@
       ]
     },
     "2026": {
-      "totalWatched": 390,
-      "uniqueFilms": 344,
-      "totalRewatches": 136,
-      "averageRating": 3.92,
+      "totalWatched": 393,
+      "uniqueFilms": 346,
+      "totalRewatches": 139,
+      "averageRating": 3.91,
       "ratingDistribution": {
         "0.5": 2,
         "1.0": 5,
         "1.5": 5,
         "2.0": 12,
         "2.5": 24,
-        "3.0": 42,
+        "3.0": 43,
         "3.5": 48,
-        "4.0": 79,
+        "4.0": 81,
         "4.5": 75,
         "5.0": 91,
         "unrated": 7
@@ -16502,7 +16506,11 @@
         },
         {
           "date": "2026-12-13",
-          "count": 3
+          "count": 4
+        },
+        {
+          "date": "2026-12-14",
+          "count": 2
         }
       ],
       "filmYearDistribution": {
@@ -16515,7 +16523,7 @@
         "1990s": 29,
         "2000s": 29,
         "2010s": 62,
-        "2020s": 229
+        "2020s": 232
       },
       "mostRewatched": [
         {
