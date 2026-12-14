@@ -1,6 +1,6 @@
 {
-  "totalWatched": 2785,
-  "uniqueFilms": 2258,
+  "totalWatched": 2788,
+  "uniqueFilms": 2261,
   "totalRewatches": 916,
   "averageRating": 3.88,
   "ratingDistribution": {
@@ -10,9 +10,9 @@
     "2.0": 114,
     "2.5": 138,
     "3.0": 318,
-    "3.5": 396,
+    "3.5": 398,
     "4.0": 582,
-    "4.5": 409,
+    "4.5": 410,
     "5.0": 625,
     "unrated": 134
   },
@@ -129,7 +129,7 @@
     "2026-09": 51,
     "2026-10": 46,
     "2026-11": 43,
-    "2026-12": 33
+    "2026-12": 36
   },
   "heatmapData": [
     {
@@ -6611,6 +6611,10 @@
     {
       "date": "2026-12-12",
       "count": 2
+    },
+    {
+      "date": "2026-12-13",
+      "count": 3
     }
   ],
   "filmYearDistribution": {
@@ -6621,11 +6625,11 @@
     "1950s": 21,
     "1960s": 33,
     "1970s": 63,
-    "1980s": 93,
-    "1990s": 176,
+    "1980s": 94,
+    "1990s": 177,
     "2000s": 290,
     "2010s": 774,
-    "2020s": 1288
+    "2020s": 1289
   },
   "mostRewatched": [
     {
@@ -6700,6 +6704,48 @@
     }
   ],
   "recentActivity": [
+    {
+      "guid": "letterboxd-entry-1629459250",
+      "filmTitle": "Rumble in the Bronx",
+      "filmYear": 1995,
+      "watchedDate": "2026-12-13",
+      "memberRating": 3.5,
+      "rewatch": false,
+      "tmdbId": 33542,
+      "link": "https://letterboxd.com/michaellamb/film/rumble-in-the-bronx/",
+      "title": "Rumble in the Bronx, 1995 - ★★★½",
+      "reviewText": "",
+      "tags": [],
+      "source": "rss"
+    },
+    {
+      "guid": "letterboxd-entry-1629249784",
+      "filmTitle": "Police Story",
+      "filmYear": 1985,
+      "watchedDate": "2026-12-13",
+      "memberRating": 4.5,
+      "rewatch": false,
+      "tmdbId": 9056,
+      "link": "https://letterboxd.com/michaellamb/film/police-story/",
+      "title": "Police Story, 1985 - ★★★★½",
+      "reviewText": "Hell yeah",
+      "tags": [],
+      "source": "rss"
+    },
+    {
+      "guid": "letterboxd-entry-1628813692",
+      "filmTitle": "Deadpool & Wolverine",
+      "filmYear": 2024,
+      "watchedDate": "2026-12-13",
+      "memberRating": 3.5,
+      "rewatch": false,
+      "tmdbId": 533535,
+      "link": "https://letterboxd.com/michaellamb/film/deadpool-wolverine/",
+      "title": "Deadpool & Wolverine, 2024 - ★★★½ (contains spoilers)",
+      "reviewText": "Peterpool is so sexy",
+      "tags": [],
+      "source": "rss"
+    },
     {
       "guid": "letterboxd-entry-1628114320",
       "filmTitle": "Captain America: Brave New World",
@@ -6935,48 +6981,6 @@
       "link": "https://letterboxd.com/michaellamb/film/gimme-2025/",
       "title": "Gimme, 2025 - ★★★",
       "reviewText": "",
-      "tags": [],
-      "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1619331852",
-      "filmTitle": "Dallas Buyers Club",
-      "filmYear": 2013,
-      "watchedDate": "2026-12-06",
-      "memberRating": 4.0,
-      "rewatch": false,
-      "tmdbId": 152532,
-      "link": "https://letterboxd.com/michaellamb/film/dallas-buyers-club/",
-      "title": "Dallas Buyers Club, 2013 - ★★★★",
-      "reviewText": "When Jennifer Garner took that hammer to the wall I felt that",
-      "tags": [],
-      "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1619495484",
-      "filmTitle": "Leave the World Behind",
-      "filmYear": 2023,
-      "watchedDate": "2026-12-06",
-      "memberRating": 3.0,
-      "rewatch": false,
-      "tmdbId": 726209,
-      "link": "https://letterboxd.com/michaellamb/film/leave-the-world-behind-2023/",
-      "title": "Leave the World Behind, 2023 - ★★★",
-      "reviewText": "seems experimental for Esmail, but I had a good time",
-      "tags": [],
-      "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1616619608",
-      "filmTitle": "On Broken Glass",
-      "filmYear": 2025,
-      "watchedDate": "2026-12-05",
-      "memberRating": 3.0,
-      "rewatch": false,
-      "tmdbId": 1624658,
-      "link": "https://letterboxd.com/michaellamb/film/on-broken-glass/",
-      "title": "On Broken Glass, 2025 - ★★★",
-      "reviewText": "ya this has substance. would love to see another version with a bigger budget &amp; directed by a woman.\n\n<a href=\"https://www.youtube.com/watch?v=KzCVicsreyc\">On Broken Glass | Horror Short Film | ALTER</a>",
       "tags": [],
       "source": "rss"
     }
@@ -8917,7 +8921,7 @@
   ],
   "dateRange": {
     "earliest": "2007-05-05",
-    "latest": "2026-12-12"
+    "latest": "2026-12-13"
   },
   "byYear": {
     "2007": {
@@ -15594,8 +15598,8 @@
       ]
     },
     "2026": {
-      "totalWatched": 387,
-      "uniqueFilms": 341,
+      "totalWatched": 390,
+      "uniqueFilms": 344,
       "totalRewatches": 136,
       "averageRating": 3.92,
       "ratingDistribution": {
@@ -15605,9 +15609,9 @@
         "2.0": 12,
         "2.5": 24,
         "3.0": 42,
-        "3.5": 46,
+        "3.5": 48,
         "4.0": 79,
-        "4.5": 74,
+        "4.5": 75,
         "5.0": 91,
         "unrated": 7
       },
@@ -16495,6 +16499,10 @@
         {
           "date": "2026-12-12",
           "count": 2
+        },
+        {
+          "date": "2026-12-13",
+          "count": 3
         }
       ],
       "filmYearDistribution": {
@@ -16503,11 +16511,11 @@
         "1950s": 4,
         "1960s": 7,
         "1970s": 10,
-        "1980s": 12,
-        "1990s": 28,
+        "1980s": 13,
+        "1990s": 29,
         "2000s": 29,
         "2010s": 62,
-        "2020s": 228
+        "2020s": 229
       },
       "mostRewatched": [
         {
