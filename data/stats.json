@@ -1,6 +1,6 @@
 {
-  "totalWatched": 2794,
-  "uniqueFilms": 2261,
+  "totalWatched": 2795,
+  "uniqueFilms": 2262,
   "totalRewatches": 922,
   "averageRating": 3.88,
   "ratingDistribution": {
@@ -12,7 +12,7 @@
     "3.0": 319,
     "3.5": 399,
     "4.0": 585,
-    "4.5": 410,
+    "4.5": 411,
     "5.0": 626,
     "unrated": 134
   },
@@ -129,7 +129,7 @@
     "2026-09": 51,
     "2026-10": 46,
     "2026-11": 43,
-    "2026-12": 42
+    "2026-12": 43
   },
   "heatmapData": [
     {
@@ -6622,7 +6622,7 @@
     },
     {
       "date": "2026-12-15",
-      "count": 1
+      "count": 2
     }
   ],
   "filmYearDistribution": {
@@ -6637,7 +6637,7 @@
     "1990s": 177,
     "2000s": 290,
     "2010s": 774,
-    "2020s": 1295
+    "2020s": 1296
   },
   "mostRewatched": [
     {
@@ -6722,7 +6722,21 @@
       "tmdbId": 1422041,
       "link": "https://letterboxd.com/michaellamb/film/la-bola-negra/1/",
       "title": "La Bola Negra, 2026 - ★★★★★ (contains spoilers)",
-      "reviewText": "<blockquote>Only mystery keeps us alive. Only mystery!</blockquote>\n\nIsabelle Durand, played by Glenn Close\n\na story is a mystery, and the story teller is the revealer of the mystery. this is why film is so compelling: a story is told with both sight and sound, and what you pay attention to is often how the story teller obfuscates the mystery right before your very presence.\n\nlos Javis have delivered to me a profound mystery about the inheritance of queer folks. my experience was enriched by following <em>The History of Sound</em> with this beautiful, generational work of art.\n\nto pass down stories of gay men often involves tragic but life-affirming action.\n\n\"Rafael? I don't understand any of it.\"\n\n<strong>EN ESPAÑA EMPIEZA A AMANECER</strong>",
+      "reviewText": "<blockquote>Only mystery keeps us alive. Only mystery!</blockquote>\n\nIsabelle Durand, played by Glenn Close\n\na story is a mystery, and the story teller is the revealer of the mystery. this is why film is so compelling: a story is told with both sight and sound, and what you pay attention to is often how the story teller obfuscates the mystery right before your very presence.\n\nLos Javis have delivered to me a profound mystery about the inheritance of queer folks. my experience was enriched by following <em>The History of Sound</em> with this beautiful, generational work of art.\n\nto pass down stories of gay men often involves tragic but life-affirming action.\n\n\"Rafael? I don't understand any of it.\"\n\n<strong>EN ESPAÑA EMPIEZA A AMANECER</strong>",
+      "tags": [],
+      "source": "rss"
+    },
+    {
+      "guid": "letterboxd-entry-1633080940",
+      "filmTitle": "Dune: Part Three",
+      "filmYear": 2026,
+      "watchedDate": "2026-12-15",
+      "memberRating": 4.5,
+      "rewatch": false,
+      "tmdbId": 1170608,
+      "link": "https://letterboxd.com/michaellamb/film/dune-part-three/",
+      "title": "Dune: Part Three, 2026 - ★★★★½",
+      "reviewText": "this <em>looks</em> and <em>sounds</em> incredible\n\nbut some of the unadaptability of the source material bleeds through the narrative here\n\ni'm not convinced my 4.5 star rating will remain stable but i do anticipate watching this multiple times (as many in IMAX or other premium format as I can budget)",
       "tags": [],
       "source": "rss"
     },
@@ -6975,20 +6989,6 @@
       "link": "https://letterboxd.com/michaellamb/film/x-men/",
       "title": "X-Men, 2000 - ★★★",
       "reviewText": "pitch perfect to go from a movie about the guys behind the Holocaust to one whose \"villain\" was a victim of the Holocaust",
-      "tags": [],
-      "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1624044708",
-      "filmTitle": "Nuremberg",
-      "filmYear": 2025,
-      "watchedDate": "2026-12-10",
-      "memberRating": 4.0,
-      "rewatch": false,
-      "tmdbId": 1214931,
-      "link": "https://letterboxd.com/michaellamb/film/nuremberg-2025/",
-      "title": "Nuremberg, 2025 - ★★★★",
-      "reviewText": "I think this was a fantastic follow-up to watching <em>Fjord</em> (2026)\n\nI've been waiting to re-sub to Netflix to watch this one, though I did borrow it from the Willie Morris library on DVD once, but they forgot to unlock the case so I returned it unseen\n\nLeo Woodall does the best here, though I was impressed with Russell Crowe’s commitment too. I’m grateful Rami Malek is talented enough to get me out of identifying him as his character in <i>MR ROBOT</i> — his arc as Kelley and his relationship to Göring is the through line for the narrative. I do wonder what was historical fiction versus fact…\n\nMary Bess recommended this",
       "tags": [],
       "source": "rss"
     }
@@ -15606,8 +15606,8 @@
       ]
     },
     "2026": {
-      "totalWatched": 396,
-      "uniqueFilms": 348,
+      "totalWatched": 397,
+      "uniqueFilms": 349,
       "totalRewatches": 142,
       "averageRating": 3.92,
       "ratingDistribution": {
@@ -15619,7 +15619,7 @@
         "3.0": 43,
         "3.5": 49,
         "4.0": 82,
-        "4.5": 75,
+        "4.5": 76,
         "5.0": 92,
         "unrated": 7
       },
@@ -16518,7 +16518,7 @@
         },
         {
           "date": "2026-12-15",
-          "count": 1
+          "count": 2
         }
       ],
       "filmYearDistribution": {
@@ -16531,7 +16531,7 @@
         "1990s": 29,
         "2000s": 29,
         "2010s": 62,
-        "2020s": 235
+        "2020s": 236
       },
       "mostRewatched": [
         {
@@ -16717,7 +16717,7 @@
     "comedycentral": 1
   },
   "watchlist": {
-    "count": 1586,
+    "count": 1585,
     "oldestAdded": "2020-03-16",
     "newestAdded": "2026-11-19",
     "recentlyAdded": [
@@ -16782,7 +16782,7 @@
         "addedDate": "2026-11-01"
       }
     ],
-    "removedSinceExport": 9,
+    "removedSinceExport": 10,
     "snapshotDate": "2026-11-21",
     "snapshotSource": "letterboxd-michaellamb-2026-11-21-05-45-utc"
   },
