@@ -1,6 +1,6 @@
 {
-  "totalWatched": 2796,
-  "uniqueFilms": 2262,
+  "totalWatched": 2797,
+  "uniqueFilms": 2263,
   "totalRewatches": 923,
   "averageRating": 3.88,
   "ratingDistribution": {
@@ -9,7 +9,7 @@
     "1.5": 32,
     "2.0": 114,
     "2.5": 138,
-    "3.0": 319,
+    "3.0": 320,
     "3.5": 399,
     "4.0": 586,
     "4.5": 411,
@@ -129,7 +129,7 @@
     "2026-09": 51,
     "2026-10": 46,
     "2026-11": 43,
-    "2026-12": 44
+    "2026-12": 45
   },
   "heatmapData": [
     {
@@ -6626,7 +6626,7 @@
     },
     {
       "date": "2026-12-17",
-      "count": 1
+      "count": 2
     }
   ],
   "filmYearDistribution": {
@@ -6641,7 +6641,7 @@
     "1990s": 177,
     "2000s": 290,
     "2010s": 774,
-    "2020s": 1297
+    "2020s": 1298
   },
   "mostRewatched": [
     {
@@ -6727,6 +6727,20 @@
       "link": "https://letterboxd.com/michaellamb/film/dune-part-three/1/",
       "title": "Dune: Part Three, 2026 - ★★★★",
       "reviewText": "Watched with Paul and Ryan\n\nPaul thought it was boring\n\nI felt like the emotional beats clicked more for me",
+      "tags": [],
+      "source": "rss"
+    },
+    {
+      "guid": "letterboxd-entry-1636726654",
+      "filmTitle": "Avengers: Doomsday",
+      "filmYear": 2026,
+      "watchedDate": "2026-12-17",
+      "memberRating": 3.0,
+      "rewatch": false,
+      "tmdbId": 1003596,
+      "link": "https://letterboxd.com/michaellamb/film/avengers-doomsday/",
+      "title": "Avengers: Doomsday, 2026 - ★★★",
+      "reviewText": "Paper thin plot but I don’t care\n\nSome Kingdom Hearts ts\n\nWatched with Ryan at Capri",
       "tags": [],
       "source": "rss"
     },
@@ -6978,20 +6992,6 @@
       "tmdbId": 1771,
       "link": "https://letterboxd.com/michaellamb/film/captain-america-the-first-avenger/",
       "title": "Captain America: The First Avenger, 2011 - ★★½",
-      "reviewText": "",
-      "tags": [],
-      "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1624760456",
-      "filmTitle": "X2",
-      "filmYear": 2003,
-      "watchedDate": "2026-12-10",
-      "memberRating": 2.5,
-      "rewatch": false,
-      "tmdbId": 36658,
-      "link": "https://letterboxd.com/michaellamb/film/x2/",
-      "title": "X2, 2003 - ★★½",
       "reviewText": "",
       "tags": [],
       "source": "rss"
@@ -15610,8 +15610,8 @@
       ]
     },
     "2026": {
-      "totalWatched": 398,
-      "uniqueFilms": 349,
+      "totalWatched": 399,
+      "uniqueFilms": 350,
       "totalRewatches": 143,
       "averageRating": 3.92,
       "ratingDistribution": {
@@ -15620,7 +15620,7 @@
         "1.5": 5,
         "2.0": 12,
         "2.5": 24,
-        "3.0": 43,
+        "3.0": 44,
         "3.5": 49,
         "4.0": 83,
         "4.5": 76,
@@ -16526,7 +16526,7 @@
         },
         {
           "date": "2026-12-17",
-          "count": 1
+          "count": 2
         }
       ],
       "filmYearDistribution": {
@@ -16539,7 +16539,7 @@
         "1990s": 29,
         "2000s": 29,
         "2010s": 62,
-        "2020s": 237
+        "2020s": 238
       },
       "mostRewatched": [
         {
