@@ -1,7 +1,7 @@
 {
-  "totalWatched": 2795,
+  "totalWatched": 2796,
   "uniqueFilms": 2262,
-  "totalRewatches": 922,
+  "totalRewatches": 923,
   "averageRating": 3.88,
   "ratingDistribution": {
     "0.5": 11,
@@ -11,7 +11,7 @@
     "2.5": 138,
     "3.0": 319,
     "3.5": 399,
-    "4.0": 585,
+    "4.0": 586,
     "4.5": 411,
     "5.0": 626,
     "unrated": 134
@@ -129,7 +129,7 @@
     "2026-09": 51,
     "2026-10": 46,
     "2026-11": 43,
-    "2026-12": 43
+    "2026-12": 44
   },
   "heatmapData": [
     {
@@ -6623,6 +6623,10 @@
     {
       "date": "2026-12-15",
       "count": 2
+    },
+    {
+      "date": "2026-12-17",
+      "count": 1
     }
   ],
   "filmYearDistribution": {
@@ -6637,7 +6641,7 @@
     "1990s": 177,
     "2000s": 290,
     "2010s": 774,
-    "2020s": 1296
+    "2020s": 1297
   },
   "mostRewatched": [
     {
@@ -6712,6 +6716,20 @@
     }
   ],
   "recentActivity": [
+    {
+      "guid": "letterboxd-entry-1636167267",
+      "filmTitle": "Dune: Part Three",
+      "filmYear": 2026,
+      "watchedDate": "2026-12-17",
+      "memberRating": 4.0,
+      "rewatch": true,
+      "tmdbId": 1170608,
+      "link": "https://letterboxd.com/michaellamb/film/dune-part-three/1/",
+      "title": "Dune: Part Three, 2026 - ★★★★",
+      "reviewText": "Watched with Paul and Ryan\n\nPaul thought it was boring\n\nI felt like the emotional beats clicked more for me",
+      "tags": [],
+      "source": "rss"
+    },
     {
       "guid": "letterboxd-entry-1632015793",
       "filmTitle": "La Bola Negra",
@@ -6975,20 +6993,6 @@
       "link": "https://letterboxd.com/michaellamb/film/x2/",
       "title": "X2, 2003 - ★★½",
       "reviewText": "",
-      "tags": [],
-      "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1624540088",
-      "filmTitle": "X-Men",
-      "filmYear": 2000,
-      "watchedDate": "2026-12-10",
-      "memberRating": 3.0,
-      "rewatch": false,
-      "tmdbId": 36657,
-      "link": "https://letterboxd.com/michaellamb/film/x-men/",
-      "title": "X-Men, 2000 - ★★★",
-      "reviewText": "pitch perfect to go from a movie about the guys behind the Holocaust to one whose \"villain\" was a victim of the Holocaust",
       "tags": [],
       "source": "rss"
     }
@@ -8929,7 +8933,7 @@
   ],
   "dateRange": {
     "earliest": "2007-05-05",
-    "latest": "2026-12-15"
+    "latest": "2026-12-17"
   },
   "byYear": {
     "2007": {
@@ -15606,9 +15610,9 @@
       ]
     },
     "2026": {
-      "totalWatched": 397,
+      "totalWatched": 398,
       "uniqueFilms": 349,
-      "totalRewatches": 142,
+      "totalRewatches": 143,
       "averageRating": 3.92,
       "ratingDistribution": {
         "0.5": 2,
@@ -15618,7 +15622,7 @@
         "2.5": 24,
         "3.0": 43,
         "3.5": 49,
-        "4.0": 82,
+        "4.0": 83,
         "4.5": 76,
         "5.0": 92,
         "unrated": 7
@@ -16519,6 +16523,10 @@
         {
           "date": "2026-12-15",
           "count": 2
+        },
+        {
+          "date": "2026-12-17",
+          "count": 1
         }
       ],
       "filmYearDistribution": {
@@ -16531,7 +16539,7 @@
         "1990s": 29,
         "2000s": 29,
         "2010s": 62,
-        "2020s": 236
+        "2020s": 237
       },
       "mostRewatched": [
         {
