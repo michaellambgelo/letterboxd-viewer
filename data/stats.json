@@ -1,18 +1,18 @@
 {
-  "totalWatched": 2797,
-  "uniqueFilms": 2263,
+  "totalWatched": 2798,
+  "uniqueFilms": 2264,
   "totalRewatches": 923,
   "averageRating": 3.88,
   "ratingDistribution": {
     "0.5": 11,
     "1.0": 26,
-    "1.5": 32,
+    "1.5": 33,
     "2.0": 114,
     "2.5": 138,
-    "3.0": 320,
+    "3.0": 319,
     "3.5": 399,
     "4.0": 586,
-    "4.5": 411,
+    "4.5": 412,
     "5.0": 626,
     "unrated": 134
   },
@@ -129,7 +129,7 @@
     "2026-09": 51,
     "2026-10": 46,
     "2026-11": 43,
-    "2026-12": 45
+    "2026-12": 46
   },
   "heatmapData": [
     {
@@ -6627,6 +6627,10 @@
     {
       "date": "2026-12-17",
       "count": 2
+    },
+    {
+      "date": "2026-12-18",
+      "count": 1
     }
   ],
   "filmYearDistribution": {
@@ -6638,7 +6642,7 @@
     "1960s": 33,
     "1970s": 63,
     "1980s": 94,
-    "1990s": 177,
+    "1990s": 178,
     "2000s": 290,
     "2010s": 774,
     "2020s": 1298
@@ -6717,6 +6721,20 @@
   ],
   "recentActivity": [
     {
+      "guid": "letterboxd-entry-1638773608",
+      "filmTitle": "Party Girl",
+      "filmYear": 1995,
+      "watchedDate": "2026-12-18",
+      "memberRating": 4.5,
+      "rewatch": false,
+      "tmdbId": 36196,
+      "link": "https://letterboxd.com/michaellamb/film/party-girl-1995/",
+      "title": "Party Girl, 1995 - ★★★★½",
+      "reviewText": "<blockquote>I'm serious about graduate school!</blockquote>\n\nThis line immediately followed with the image of a man in a jockstrap dancing up on the woman who said it",
+      "tags": [],
+      "source": "rss"
+    },
+    {
       "guid": "letterboxd-entry-1636167267",
       "filmTitle": "Dune: Part Three",
       "filmYear": 2026,
@@ -6735,12 +6753,12 @@
       "filmTitle": "Avengers: Doomsday",
       "filmYear": 2026,
       "watchedDate": "2026-12-17",
-      "memberRating": 3.0,
+      "memberRating": 1.5,
       "rewatch": false,
       "tmdbId": 1003596,
       "link": "https://letterboxd.com/michaellamb/film/avengers-doomsday/",
-      "title": "Avengers: Doomsday, 2026 - ★★★",
-      "reviewText": "Paper thin plot but I don’t care\n\nSome Kingdom Hearts ts\n\nWatched with Ryan at Capri",
+      "title": "Avengers: Doomsday, 2026 - ★½",
+      "reviewText": "Paper thin plot but I don’t care\n\nwhat i do care about is being sold half a story. there are <em>rumors</em> that a director's cut might be released in 2027 which adds 75 minutes. while 3h45m doesn't seem like a reasonable rumor, a director's cut ahead of <em>Secret Wars</em> doesn't feel unreasonable, even if it's just a few minutes like <em>Endgame: Encore</em> or a substantial addition of up to 30m.\n\nwhy did i buy a ticket for a whole movie when you are literally giving me half? I'll pay money for <em>Secret Wars</em> just to see what the fuck happens but I won't spend more money on <em>Doomsday</em>\n\nWatched with Ryan at Capri",
       "tags": [],
       "source": "rss"
     },
@@ -6978,20 +6996,6 @@
       "tmdbId": 24428,
       "link": "https://letterboxd.com/michaellamb/film/the-avengers-2012/",
       "title": "The Avengers, 2012 - ★★★",
-      "reviewText": "",
-      "tags": [],
-      "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1624896670",
-      "filmTitle": "Captain America: The First Avenger",
-      "filmYear": 2011,
-      "watchedDate": "2026-12-10",
-      "memberRating": 2.5,
-      "rewatch": false,
-      "tmdbId": 1771,
-      "link": "https://letterboxd.com/michaellamb/film/captain-america-the-first-avenger/",
-      "title": "Captain America: The First Avenger, 2011 - ★★½",
       "reviewText": "",
       "tags": [],
       "source": "rss"
@@ -8933,7 +8937,7 @@
   ],
   "dateRange": {
     "earliest": "2007-05-05",
-    "latest": "2026-12-17"
+    "latest": "2026-12-18"
   },
   "byYear": {
     "2007": {
@@ -15610,20 +15614,20 @@
       ]
     },
     "2026": {
-      "totalWatched": 399,
-      "uniqueFilms": 350,
+      "totalWatched": 400,
+      "uniqueFilms": 351,
       "totalRewatches": 143,
-      "averageRating": 3.92,
+      "averageRating": 3.91,
       "ratingDistribution": {
         "0.5": 2,
         "1.0": 5,
-        "1.5": 5,
+        "1.5": 6,
         "2.0": 12,
         "2.5": 24,
-        "3.0": 44,
+        "3.0": 43,
         "3.5": 49,
         "4.0": 83,
-        "4.5": 76,
+        "4.5": 77,
         "5.0": 92,
         "unrated": 7
       },
@@ -16527,6 +16531,10 @@
         {
           "date": "2026-12-17",
           "count": 2
+        },
+        {
+          "date": "2026-12-18",
+          "count": 1
         }
       ],
       "filmYearDistribution": {
@@ -16536,7 +16544,7 @@
         "1960s": 7,
         "1970s": 10,
         "1980s": 13,
-        "1990s": 29,
+        "1990s": 30,
         "2000s": 29,
         "2010s": 62,
         "2020s": 238
