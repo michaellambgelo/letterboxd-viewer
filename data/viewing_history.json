@@ -1,5 +1,33 @@
 [
   {
+    "guid": "letterboxd-entry-1645745926",
+    "filmTitle": "You Can See Everything",
+    "filmYear": 2026,
+    "watchedDate": "2026-12-21",
+    "memberRating": 5.0,
+    "rewatch": true,
+    "tmdbId": 1765072,
+    "link": "https://letterboxd.com/michaellamb/film/you-can-see-everything/4/",
+    "title": "You Can See Everything, 2026 - ★★★★★",
+    "reviewText": "watched with vic and hunter\n\nevery 10-15 minutes, vic would say \"this is so weird\"",
+    "tags": [],
+    "source": "rss"
+  },
+  {
+    "guid": "letterboxd-entry-1645742499",
+    "filmTitle": "Ray Gunn",
+    "filmYear": 2026,
+    "watchedDate": "2026-12-21",
+    "memberRating": null,
+    "rewatch": false,
+    "tmdbId": 940009,
+    "link": "https://letterboxd.com/michaellamb/film/ray-gunn/",
+    "title": "Ray Gunn, 2026",
+    "reviewText": "",
+    "tags": [],
+    "source": "rss"
+  },
+  {
     "guid": "letterboxd-entry-1638773608",
     "filmTitle": "Party Girl",
     "filmYear": 1995,

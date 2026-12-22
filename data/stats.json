@@ -1,7 +1,7 @@
 {
-  "totalWatched": 2798,
-  "uniqueFilms": 2264,
-  "totalRewatches": 923,
+  "totalWatched": 2800,
+  "uniqueFilms": 2265,
+  "totalRewatches": 924,
   "averageRating": 3.88,
   "ratingDistribution": {
     "0.5": 11,
@@ -13,8 +13,8 @@
     "3.5": 399,
     "4.0": 586,
     "4.5": 412,
-    "5.0": 626,
-    "unrated": 134
+    "5.0": 627,
+    "unrated": 135
   },
   "filmsByMonth": {
     "2007-05": 1,
@@ -129,7 +129,7 @@
     "2026-09": 51,
     "2026-10": 46,
     "2026-11": 43,
-    "2026-12": 46
+    "2026-12": 48
   },
   "heatmapData": [
     {
@@ -6631,6 +6631,10 @@
     {
       "date": "2026-12-18",
       "count": 1
+    },
+    {
+      "date": "2026-12-21",
+      "count": 2
     }
   ],
   "filmYearDistribution": {
@@ -6645,7 +6649,7 @@
     "1990s": 178,
     "2000s": 290,
     "2010s": 774,
-    "2020s": 1298
+    "2020s": 1300
   },
   "mostRewatched": [
     {
@@ -6720,6 +6724,34 @@
     }
   ],
   "recentActivity": [
+    {
+      "guid": "letterboxd-entry-1645745926",
+      "filmTitle": "You Can See Everything",
+      "filmYear": 2026,
+      "watchedDate": "2026-12-21",
+      "memberRating": 5.0,
+      "rewatch": true,
+      "tmdbId": 1765072,
+      "link": "https://letterboxd.com/michaellamb/film/you-can-see-everything/4/",
+      "title": "You Can See Everything, 2026 - ★★★★★",
+      "reviewText": "watched with vic and hunter\n\nevery 10-15 minutes, vic would say \"this is so weird\"",
+      "tags": [],
+      "source": "rss"
+    },
+    {
+      "guid": "letterboxd-entry-1645742499",
+      "filmTitle": "Ray Gunn",
+      "filmYear": 2026,
+      "watchedDate": "2026-12-21",
+      "memberRating": null,
+      "rewatch": false,
+      "tmdbId": 940009,
+      "link": "https://letterboxd.com/michaellamb/film/ray-gunn/",
+      "title": "Ray Gunn, 2026",
+      "reviewText": "",
+      "tags": [],
+      "source": "rss"
+    },
     {
       "guid": "letterboxd-entry-1638773608",
       "filmTitle": "Party Girl",
@@ -6971,37 +7003,16 @@
       "reviewText": "",
       "tags": [],
       "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1626322835",
-      "filmTitle": "Spider-Man: No Way Home",
-      "filmYear": 2021,
-      "watchedDate": "2026-12-11",
-      "memberRating": 2.5,
-      "rewatch": true,
-      "tmdbId": 634649,
-      "link": "https://letterboxd.com/michaellamb/film/spider-man-no-way-home/3/",
-      "title": "Spider-Man: No Way Home, 2021 - ★★½",
-      "reviewText": "",
-      "tags": [],
-      "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1625022921",
-      "filmTitle": "The Avengers",
-      "filmYear": 2012,
-      "watchedDate": "2026-12-10",
-      "memberRating": 3.0,
-      "rewatch": false,
-      "tmdbId": 24428,
-      "link": "https://letterboxd.com/michaellamb/film/the-avengers-2012/",
-      "title": "The Avengers, 2012 - ★★★",
-      "reviewText": "",
-      "tags": [],
-      "source": "rss"
     }
   ],
   "highestRated": [
+    {
+      "filmTitle": "You Can See Everything",
+      "filmYear": 2026,
+      "watchedDate": "2026-12-21",
+      "link": "https://letterboxd.com/michaellamb/film/you-can-see-everything/4/",
+      "tmdbId": 1765072
+    },
     {
       "filmTitle": "La Bola Negra",
       "filmYear": 2026,
@@ -7057,13 +7068,6 @@
       "watchedDate": "2026-11-26",
       "link": "https://letterboxd.com/michaellamb/film/club-kid/",
       "tmdbId": 1585239
-    },
-    {
-      "filmTitle": "You Can See Everything",
-      "filmYear": 2026,
-      "watchedDate": "2026-11-26",
-      "link": "https://letterboxd.com/michaellamb/film/you-can-see-everything/3/",
-      "tmdbId": 1765072
     },
     {
       "filmTitle": "Oppenheimer",
@@ -8937,7 +8941,7 @@
   ],
   "dateRange": {
     "earliest": "2007-05-05",
-    "latest": "2026-12-18"
+    "latest": "2026-12-21"
   },
   "byYear": {
     "2007": {
@@ -15614,10 +15618,10 @@
       ]
     },
     "2026": {
-      "totalWatched": 400,
-      "uniqueFilms": 351,
-      "totalRewatches": 143,
-      "averageRating": 3.91,
+      "totalWatched": 402,
+      "uniqueFilms": 352,
+      "totalRewatches": 144,
+      "averageRating": 3.92,
       "ratingDistribution": {
         "0.5": 2,
         "1.0": 5,
@@ -15628,8 +15632,8 @@
         "3.5": 49,
         "4.0": 83,
         "4.5": 77,
-        "5.0": 92,
-        "unrated": 7
+        "5.0": 93,
+        "unrated": 8
       },
       "heatmapData": [
         {
@@ -16535,6 +16539,10 @@
         {
           "date": "2026-12-18",
           "count": 1
+        },
+        {
+          "date": "2026-12-21",
+          "count": 2
         }
       ],
       "filmYearDistribution": {
@@ -16547,7 +16555,7 @@
         "1990s": 30,
         "2000s": 29,
         "2010s": 62,
-        "2020s": 238
+        "2020s": 240
       },
       "mostRewatched": [
         {
@@ -16587,6 +16595,12 @@
         }
       ],
       "highestRated": [
+        {
+          "filmTitle": "You Can See Everything",
+          "filmYear": 2026,
+          "watchedDate": "2026-12-21",
+          "link": "https://letterboxd.com/michaellamb/film/you-can-see-everything/4/"
+        },
         {
           "filmTitle": "La Bola Negra",
           "filmYear": 2026,
@@ -16634,12 +16648,6 @@
           "filmYear": 2026,
           "watchedDate": "2026-11-26",
           "link": "https://letterboxd.com/michaellamb/film/club-kid/"
-        },
-        {
-          "filmTitle": "You Can See Everything",
-          "filmYear": 2026,
-          "watchedDate": "2026-11-26",
-          "link": "https://letterboxd.com/michaellamb/film/you-can-see-everything/3/"
         },
         {
           "filmTitle": "Oppenheimer",
@@ -16733,7 +16741,7 @@
     "comedycentral": 1
   },
   "watchlist": {
-    "count": 1585,
+    "count": 1584,
     "oldestAdded": "2020-03-16",
     "newestAdded": "2026-11-19",
     "recentlyAdded": [
@@ -16798,7 +16806,7 @@
         "addedDate": "2026-11-01"
       }
     ],
-    "removedSinceExport": 10,
+    "removedSinceExport": 11,
     "snapshotDate": "2026-11-21",
     "snapshotSource": "letterboxd-michaellamb-2026-11-21-05-45-utc"
   },
