@@ -11,10 +11,10 @@
     "2.5": 138,
     "3.0": 319,
     "3.5": 399,
-    "4.0": 586,
+    "4.0": 587,
     "4.5": 412,
     "5.0": 627,
-    "unrated": 135
+    "unrated": 134
   },
   "filmsByMonth": {
     "2007-05": 1,
@@ -6743,12 +6743,12 @@
       "filmTitle": "Ray Gunn",
       "filmYear": 2026,
       "watchedDate": "2026-12-21",
-      "memberRating": null,
+      "memberRating": 4.0,
       "rewatch": false,
       "tmdbId": 940009,
       "link": "https://letterboxd.com/michaellamb/film/ray-gunn/",
-      "title": "Ray Gunn, 2026",
-      "reviewText": "",
+      "title": "Ray Gunn, 2026 - ★★★★",
+      "reviewText": "there's a bit more slapstick in this than i'd personally prefer, but it also works to be a high quality family film. it's got some things i don't imagine i'd see anywhere else, and i love it for that.",
       "tags": [],
       "source": "rss"
     },
@@ -15630,10 +15630,10 @@
         "2.5": 24,
         "3.0": 43,
         "3.5": 49,
-        "4.0": 83,
+        "4.0": 84,
         "4.5": 77,
         "5.0": 93,
-        "unrated": 8
+        "unrated": 7
       },
       "heatmapData": [
         {
