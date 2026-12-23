@@ -1,7 +1,7 @@
 {
-  "totalWatched": 2800,
+  "totalWatched": 2801,
   "uniqueFilms": 2265,
-  "totalRewatches": 924,
+  "totalRewatches": 925,
   "averageRating": 3.88,
   "ratingDistribution": {
     "0.5": 11,
@@ -12,7 +12,7 @@
     "3.0": 319,
     "3.5": 399,
     "4.0": 587,
-    "4.5": 412,
+    "4.5": 413,
     "5.0": 627,
     "unrated": 134
   },
@@ -129,7 +129,7 @@
     "2026-09": 51,
     "2026-10": 46,
     "2026-11": 43,
-    "2026-12": 48
+    "2026-12": 49
   },
   "heatmapData": [
     {
@@ -6635,6 +6635,10 @@
     {
       "date": "2026-12-21",
       "count": 2
+    },
+    {
+      "date": "2026-12-23",
+      "count": 1
     }
   ],
   "filmYearDistribution": {
@@ -6649,7 +6653,7 @@
     "1990s": 178,
     "2000s": 290,
     "2010s": 774,
-    "2020s": 1300
+    "2020s": 1301
   },
   "mostRewatched": [
     {
@@ -6724,6 +6728,20 @@
     }
   ],
   "recentActivity": [
+    {
+      "guid": "letterboxd-entry-1648893317",
+      "filmTitle": "The Holdovers",
+      "filmYear": 2023,
+      "watchedDate": "2026-12-23",
+      "memberRating": 4.5,
+      "rewatch": true,
+      "tmdbId": 840430,
+      "link": "https://letterboxd.com/michaellamb/film/the-holdovers/3/",
+      "title": "The Holdovers, 2023 - ★★★★½",
+      "reviewText": "the soundtrack is a warm hug.\n\nthe Hugh Kavanaugh scene is straight out of <em>Groundhog Day</em> (1993)\n\ni would absolutely read <em>Light and Magic in the Ancient World</em>\n\n<blockquote>\"Merry Christmas. What the fuck just happened?\"</blockquote>",
+      "tags": [],
+      "source": "rss"
+    },
     {
       "guid": "letterboxd-entry-1645745926",
       "filmTitle": "You Can See Everything",
@@ -6987,20 +7005,6 @@
       "link": "https://letterboxd.com/michaellamb/film/avengers-endgame/1/",
       "title": "Avengers: Endgame, 2019 - ★★★★½",
       "reviewText": "when Cap says, \"Avengers, assemble\" I did have tears in my eyes I must admit\n\nwatched the Encore edition",
-      "tags": [],
-      "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1625384591",
-      "filmTitle": "Avengers: Infinity War",
-      "filmYear": 2018,
-      "watchedDate": "2026-12-11",
-      "memberRating": 3.0,
-      "rewatch": false,
-      "tmdbId": 299536,
-      "link": "https://letterboxd.com/michaellamb/film/avengers-infinity-war/",
-      "title": "Avengers: Infinity War, 2018 - ★★★",
-      "reviewText": "",
       "tags": [],
       "source": "rss"
     }
@@ -8941,7 +8945,7 @@
   ],
   "dateRange": {
     "earliest": "2007-05-05",
-    "latest": "2026-12-21"
+    "latest": "2026-12-23"
   },
   "byYear": {
     "2007": {
@@ -15618,9 +15622,9 @@
       ]
     },
     "2026": {
-      "totalWatched": 402,
-      "uniqueFilms": 352,
-      "totalRewatches": 144,
+      "totalWatched": 403,
+      "uniqueFilms": 353,
+      "totalRewatches": 145,
       "averageRating": 3.92,
       "ratingDistribution": {
         "0.5": 2,
@@ -15631,7 +15635,7 @@
         "3.0": 43,
         "3.5": 49,
         "4.0": 84,
-        "4.5": 77,
+        "4.5": 78,
         "5.0": 93,
         "unrated": 7
       },
@@ -16543,6 +16547,10 @@
         {
           "date": "2026-12-21",
           "count": 2
+        },
+        {
+          "date": "2026-12-23",
+          "count": 1
         }
       ],
       "filmYearDistribution": {
@@ -16555,7 +16563,7 @@
         "1990s": 30,
         "2000s": 29,
         "2010s": 62,
-        "2020s": 240
+        "2020s": 241
       },
       "mostRewatched": [
         {
