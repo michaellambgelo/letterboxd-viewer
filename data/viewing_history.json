@@ -28,6 +28,48 @@
     "source": "rss"
   },
   {
+    "guid": "letterboxd-entry-1652486636",
+    "filmTitle": "Die Hard",
+    "filmYear": 1988,
+    "watchedDate": "2026-12-24",
+    "memberRating": 4.5,
+    "rewatch": true,
+    "tmdbId": 562,
+    "link": "https://letterboxd.com/michaellamb/film/die-hard/2/",
+    "title": "Die Hard, 1988 - ★★★★½",
+    "reviewText": "Merry Christmas Eve 🎄",
+    "tags": [],
+    "source": "rss"
+  },
+  {
+    "guid": "letterboxd-entry-1652183386",
+    "filmTitle": "Anastasia",
+    "filmYear": 1997,
+    "watchedDate": "2026-12-24",
+    "memberRating": 4.0,
+    "rewatch": false,
+    "tmdbId": 9444,
+    "link": "https://letterboxd.com/michaellamb/film/anastasia-1997/",
+    "title": "Anastasia, 1997 - ★★★★",
+    "reviewText": "",
+    "tags": [],
+    "source": "rss"
+  },
+  {
+    "guid": "letterboxd-entry-1652182467",
+    "filmTitle": "The Nightmare Before Christmas",
+    "filmYear": 1993,
+    "watchedDate": "2026-12-24",
+    "memberRating": 3.5,
+    "rewatch": false,
+    "tmdbId": 9479,
+    "link": "https://letterboxd.com/michaellamb/film/the-nightmare-before-christmas/",
+    "title": "The Nightmare Before Christmas, 1993 - ★★★½",
+    "reviewText": "",
+    "tags": [],
+    "source": "rss"
+  },
+  {
     "guid": "letterboxd-entry-1648893317",
     "filmTitle": "The Holdovers",
     "filmYear": 2023,
