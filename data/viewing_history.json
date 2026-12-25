@@ -1,5 +1,19 @@
 [
   {
+    "guid": "letterboxd-entry-1652883534",
+    "filmTitle": "Home Alone 2: Lost in New York",
+    "filmYear": 1992,
+    "watchedDate": "2026-12-25",
+    "memberRating": 3.5,
+    "rewatch": true,
+    "tmdbId": 772,
+    "link": "https://letterboxd.com/michaellamb/film/home-alone-2-lost-in-new-york/1/",
+    "title": "Home Alone 2: Lost in New York, 1992 - ★★★½",
+    "reviewText": "",
+    "tags": [],
+    "source": "rss"
+  },
+  {
     "guid": "letterboxd-entry-1651845882",
     "filmTitle": "It's a Wonderful Life",
     "filmYear": 1946,
@@ -66,6 +80,20 @@
     "link": "https://letterboxd.com/michaellamb/film/the-nightmare-before-christmas/",
     "title": "The Nightmare Before Christmas, 1993 - ★★★½",
     "reviewText": "",
+    "tags": [],
+    "source": "rss"
+  },
+  {
+    "guid": "letterboxd-entry-1652713120",
+    "filmTitle": "Home Alone",
+    "filmYear": 1990,
+    "watchedDate": "2026-12-24",
+    "memberRating": 5.0,
+    "rewatch": true,
+    "tmdbId": 771,
+    "link": "https://letterboxd.com/michaellamb/film/home-alone/1/",
+    "title": "Home Alone, 1990 - ★★★★★",
+    "reviewText": "I am literally home alone with a creepy crawly critter (my cat Olivia)",
     "tags": [],
     "source": "rss"
   },

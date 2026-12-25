@@ -1,7 +1,7 @@
 {
-  "totalWatched": 2807,
+  "totalWatched": 2809,
   "uniqueFilms": 2266,
-  "totalRewatches": 928,
+  "totalRewatches": 930,
   "averageRating": 3.88,
   "ratingDistribution": {
     "0.5": 11,
@@ -10,10 +10,10 @@
     "2.0": 114,
     "2.5": 138,
     "3.0": 319,
-    "3.5": 400,
+    "3.5": 401,
     "4.0": 589,
     "4.5": 414,
-    "5.0": 629,
+    "5.0": 630,
     "unrated": 134
   },
   "filmsByMonth": {
@@ -129,7 +129,7 @@
     "2026-09": 51,
     "2026-10": 46,
     "2026-11": 43,
-    "2026-12": 55
+    "2026-12": 57
   },
   "heatmapData": [
     {
@@ -6642,7 +6642,11 @@
     },
     {
       "date": "2026-12-24",
-      "count": 5
+      "count": 6
+    },
+    {
+      "date": "2026-12-25",
+      "count": 1
     }
   ],
   "filmYearDistribution": {
@@ -6654,7 +6658,7 @@
     "1960s": 33,
     "1970s": 63,
     "1980s": 96,
-    "1990s": 180,
+    "1990s": 182,
     "2000s": 290,
     "2010s": 774,
     "2020s": 1302
@@ -6733,6 +6737,20 @@
   ],
   "recentActivity": [
     {
+      "guid": "letterboxd-entry-1652883534",
+      "filmTitle": "Home Alone 2: Lost in New York",
+      "filmYear": 1992,
+      "watchedDate": "2026-12-25",
+      "memberRating": 3.5,
+      "rewatch": true,
+      "tmdbId": 772,
+      "link": "https://letterboxd.com/michaellamb/film/home-alone-2-lost-in-new-york/1/",
+      "title": "Home Alone 2: Lost in New York, 1992 - ★★★½",
+      "reviewText": "",
+      "tags": [],
+      "source": "rss"
+    },
+    {
       "guid": "letterboxd-entry-1651845882",
       "filmTitle": "It's a Wonderful Life",
       "filmYear": 1946,
@@ -6799,6 +6817,20 @@
       "link": "https://letterboxd.com/michaellamb/film/the-nightmare-before-christmas/",
       "title": "The Nightmare Before Christmas, 1993 - ★★★½",
       "reviewText": "",
+      "tags": [],
+      "source": "rss"
+    },
+    {
+      "guid": "letterboxd-entry-1652713120",
+      "filmTitle": "Home Alone",
+      "filmYear": 1990,
+      "watchedDate": "2026-12-24",
+      "memberRating": 5.0,
+      "rewatch": true,
+      "tmdbId": 771,
+      "link": "https://letterboxd.com/michaellamb/film/home-alone/1/",
+      "title": "Home Alone, 1990 - ★★★★★",
+      "reviewText": "I am literally home alone with a creepy crawly critter (my cat Olivia)",
       "tags": [],
       "source": "rss"
     },
@@ -6983,34 +7015,6 @@
       "reviewText": "fantastic double feature with <em>Behemoth!</em>\n\nthis completes my marathon of the \"Countdown to Doomsday\" playlist on Disney+\n\nThe list included <em>VisionQuest</em> and <em>Loki</em> but I've seen both series once and don't really need to again.\n\nThis has been an interesting experience, hopping through 25+ years of filmmaking and storytelling..",
       "tags": [],
       "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1629459250",
-      "filmTitle": "Rumble in the Bronx",
-      "filmYear": 1995,
-      "watchedDate": "2026-12-13",
-      "memberRating": 3.5,
-      "rewatch": false,
-      "tmdbId": 33542,
-      "link": "https://letterboxd.com/michaellamb/film/rumble-in-the-bronx/",
-      "title": "Rumble in the Bronx, 1995 - ★★★½",
-      "reviewText": "",
-      "tags": [],
-      "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1629249784",
-      "filmTitle": "Police Story",
-      "filmYear": 1985,
-      "watchedDate": "2026-12-13",
-      "memberRating": 4.5,
-      "rewatch": false,
-      "tmdbId": 9056,
-      "link": "https://letterboxd.com/michaellamb/film/police-story/",
-      "title": "Police Story, 1985 - ★★★★½",
-      "reviewText": "Hell yeah",
-      "tags": [],
-      "source": "rss"
     }
   ],
   "highestRated": [
@@ -7020,6 +7024,13 @@
       "watchedDate": "2026-12-24",
       "link": "https://letterboxd.com/michaellamb/film/its-a-wonderful-life/3/",
       "tmdbId": 1585
+    },
+    {
+      "filmTitle": "Home Alone",
+      "filmYear": 1990,
+      "watchedDate": "2026-12-24",
+      "link": "https://letterboxd.com/michaellamb/film/home-alone/1/",
+      "tmdbId": 771
     },
     {
       "filmTitle": "Wake Up Dead Man",
@@ -8963,7 +8974,7 @@
   ],
   "dateRange": {
     "earliest": "2007-05-05",
-    "latest": "2026-12-24"
+    "latest": "2026-12-25"
   },
   "byYear": {
     "2007": {
@@ -15640,10 +15651,10 @@
       ]
     },
     "2026": {
-      "totalWatched": 409,
-      "uniqueFilms": 359,
-      "totalRewatches": 148,
-      "averageRating": 3.92,
+      "totalWatched": 411,
+      "uniqueFilms": 361,
+      "totalRewatches": 150,
+      "averageRating": 3.93,
       "ratingDistribution": {
         "0.5": 2,
         "1.0": 5,
@@ -15651,10 +15662,10 @@
         "2.0": 12,
         "2.5": 24,
         "3.0": 43,
-        "3.5": 50,
+        "3.5": 51,
         "4.0": 86,
         "4.5": 79,
-        "5.0": 95,
+        "5.0": 96,
         "unrated": 7
       },
       "heatmapData": [
@@ -16572,7 +16583,11 @@
         },
         {
           "date": "2026-12-24",
-          "count": 5
+          "count": 6
+        },
+        {
+          "date": "2026-12-25",
+          "count": 1
         }
       ],
       "filmYearDistribution": {
@@ -16583,7 +16598,7 @@
         "1960s": 7,
         "1970s": 10,
         "1980s": 15,
-        "1990s": 32,
+        "1990s": 34,
         "2000s": 29,
         "2010s": 62,
         "2020s": 242
@@ -16633,6 +16648,12 @@
           "link": "https://letterboxd.com/michaellamb/film/its-a-wonderful-life/3/"
         },
         {
+          "filmTitle": "Home Alone",
+          "filmYear": 1990,
+          "watchedDate": "2026-12-24",
+          "link": "https://letterboxd.com/michaellamb/film/home-alone/1/"
+        },
+        {
           "filmTitle": "Wake Up Dead Man",
           "filmYear": 2025,
           "watchedDate": "2026-12-23",
@@ -16679,12 +16700,6 @@
           "filmYear": 2025,
           "watchedDate": "2026-11-28",
           "link": "https://letterboxd.com/michaellamb/film/bugonia/3/"
-        },
-        {
-          "filmTitle": "Wicker",
-          "filmYear": 2026,
-          "watchedDate": "2026-11-26",
-          "link": "https://letterboxd.com/michaellamb/film/wicker/"
         }
       ]
     }
