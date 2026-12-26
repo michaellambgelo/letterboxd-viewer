@@ -56,6 +56,20 @@
     "source": "rss"
   },
   {
+    "guid": "letterboxd-entry-1655384894",
+    "filmTitle": "Variety",
+    "filmYear": 1983,
+    "watchedDate": "2026-12-25",
+    "memberRating": 3.0,
+    "rewatch": false,
+    "tmdbId": 85129,
+    "link": "https://letterboxd.com/michaellamb/film/variety/",
+    "title": "Variety, 1983 - ★★★",
+    "reviewText": "every now and then I remember <a href=\"https://www.lecinemaclub.com/\">Le Cinema Club</a> exists",
+    "tags": [],
+    "source": "rss"
+  },
+  {
     "guid": "letterboxd-entry-1651845882",
     "filmTitle": "It's a Wonderful Life",
     "filmYear": 1946,
@@ -130,11 +144,11 @@
     "filmTitle": "Home Alone",
     "filmYear": 1990,
     "watchedDate": "2026-12-24",
-    "memberRating": 5.0,
+    "memberRating": 4.5,
     "rewatch": true,
     "tmdbId": 771,
     "link": "https://letterboxd.com/michaellamb/film/home-alone/1/",
-    "title": "Home Alone, 1990 - ★★★★★",
+    "title": "Home Alone, 1990 - ★★★★½",
     "reviewText": "I am literally home alone with a creepy crawly critter (my cat Olivia)",
     "tags": [],
     "source": "rss"
