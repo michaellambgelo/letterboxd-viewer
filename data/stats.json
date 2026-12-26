@@ -1,6 +1,6 @@
 {
-  "totalWatched": 2810,
-  "uniqueFilms": 2266,
+  "totalWatched": 2812,
+  "uniqueFilms": 2268,
   "totalRewatches": 930,
   "averageRating": 3.88,
   "ratingDistribution": {
@@ -11,9 +11,9 @@
     "2.5": 138,
     "3.0": 319,
     "3.5": 401,
-    "4.0": 589,
+    "4.0": 590,
     "4.5": 415,
-    "5.0": 630,
+    "5.0": 631,
     "unrated": 134
   },
   "filmsByMonth": {
@@ -129,7 +129,7 @@
     "2026-09": 51,
     "2026-10": 46,
     "2026-11": 43,
-    "2026-12": 58
+    "2026-12": 60
   },
   "heatmapData": [
     {
@@ -6646,7 +6646,7 @@
     },
     {
       "date": "2026-12-25",
-      "count": 2
+      "count": 4
     }
   ],
   "filmYearDistribution": {
@@ -6661,7 +6661,7 @@
     "1990s": 182,
     "2000s": 290,
     "2010s": 775,
-    "2020s": 1302
+    "2020s": 1304
   },
   "mostRewatched": [
     {
@@ -6761,6 +6761,34 @@
       "link": "https://letterboxd.com/michaellamb/film/black-mirror-white-christmas/",
       "title": "Black Mirror: White Christmas, 2014 - ★★★★½",
       "reviewText": "prepping for a wholesome viewing of <em>Werwulf</em> with another feel-good Christmas story",
+      "tags": [],
+      "source": "rss"
+    },
+    {
+      "guid": "letterboxd-entry-1654650028",
+      "filmTitle": "The Debut",
+      "filmYear": 2026,
+      "watchedDate": "2026-12-25",
+      "memberRating": 5.0,
+      "rewatch": false,
+      "tmdbId": 1391239,
+      "link": "https://letterboxd.com/michaellamb/film/the-debut-2026/",
+      "title": "The Debut, 2026 - ★★★★★",
+      "reviewText": "perfect\n\nwatched with Bear",
+      "tags": [],
+      "source": "rss"
+    },
+    {
+      "guid": "letterboxd-entry-1654637597",
+      "filmTitle": "Werwulf",
+      "filmYear": 2026,
+      "watchedDate": "2026-12-25",
+      "memberRating": 4.0,
+      "rewatch": false,
+      "tmdbId": 1421903,
+      "link": "https://letterboxd.com/michaellamb/film/werwulf/",
+      "title": "Werwulf, 2026 - ★★★★",
+      "reviewText": "gonna watch this every Christenmasse now\n\nwatched with Michael, Matthew, Morgan, and Bear",
       "tags": [],
       "source": "rss"
     },
@@ -6987,37 +7015,16 @@
       "reviewText": "this has heart.\n\nkeeping my fingers crossed that <em>Doomsday</em> has even half of what this story does",
       "tags": [],
       "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1630733998",
-      "filmTitle": "Behemoth!",
-      "filmYear": 2026,
-      "watchedDate": "2026-12-14",
-      "memberRating": 4.0,
-      "rewatch": true,
-      "tmdbId": 1452168,
-      "link": "https://letterboxd.com/michaellamb/film/behemoth-2026/1/",
-      "title": "Behemoth!, 2026 - ★★★★",
-      "reviewText": "Really wonderful\n\nWatched with Jon Nolan",
-      "tags": [],
-      "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1631260381",
-      "filmTitle": "The History of Sound",
-      "filmYear": 2025,
-      "watchedDate": "2026-12-14",
-      "memberRating": 4.0,
-      "rewatch": true,
-      "tmdbId": 891584,
-      "link": "https://letterboxd.com/michaellamb/film/the-history-of-sound/2/",
-      "title": "The History of Sound, 2025 - ★★★★",
-      "reviewText": "i love folk music. i love what this movie says about folk music.\n\ni love folk like Lionel Worthing &amp; David White\n\n\"happiness isn't a story\" — cut to two men sleeping and at rest",
-      "tags": [],
-      "source": "rss"
     }
   ],
   "highestRated": [
+    {
+      "filmTitle": "The Debut",
+      "filmYear": 2026,
+      "watchedDate": "2026-12-25",
+      "link": "https://letterboxd.com/michaellamb/film/the-debut-2026/",
+      "tmdbId": 1391239
+    },
     {
       "filmTitle": "It's a Wonderful Life",
       "filmYear": 1946,
@@ -15651,8 +15658,8 @@
       ]
     },
     "2026": {
-      "totalWatched": 412,
-      "uniqueFilms": 362,
+      "totalWatched": 414,
+      "uniqueFilms": 364,
       "totalRewatches": 150,
       "averageRating": 3.93,
       "ratingDistribution": {
@@ -15663,9 +15670,9 @@
         "2.5": 24,
         "3.0": 43,
         "3.5": 51,
-        "4.0": 86,
+        "4.0": 87,
         "4.5": 80,
-        "5.0": 96,
+        "5.0": 97,
         "unrated": 7
       },
       "heatmapData": [
@@ -16587,7 +16594,7 @@
         },
         {
           "date": "2026-12-25",
-          "count": 2
+          "count": 4
         }
       ],
       "filmYearDistribution": {
@@ -16601,7 +16608,7 @@
         "1990s": 34,
         "2000s": 29,
         "2010s": 63,
-        "2020s": 242
+        "2020s": 244
       },
       "mostRewatched": [
         {
@@ -16641,6 +16648,12 @@
         }
       ],
       "highestRated": [
+        {
+          "filmTitle": "The Debut",
+          "filmYear": 2026,
+          "watchedDate": "2026-12-25",
+          "link": "https://letterboxd.com/michaellamb/film/the-debut-2026/"
+        },
         {
           "filmTitle": "It's a Wonderful Life",
           "filmYear": 1946,
@@ -16694,12 +16707,6 @@
           "filmYear": 2022,
           "watchedDate": "2026-12-01",
           "link": "https://letterboxd.com/michaellamb/film/babylon-2022/6/"
-        },
-        {
-          "filmTitle": "Bugonia",
-          "filmYear": 2025,
-          "watchedDate": "2026-11-28",
-          "link": "https://letterboxd.com/michaellamb/film/bugonia/3/"
         }
       ]
     }
@@ -16787,7 +16794,7 @@
     "comedycentral": 1
   },
   "watchlist": {
-    "count": 1584,
+    "count": 1583,
     "oldestAdded": "2020-03-16",
     "newestAdded": "2026-11-19",
     "recentlyAdded": [
@@ -16852,7 +16859,7 @@
         "addedDate": "2026-11-01"
       }
     ],
-    "removedSinceExport": 11,
+    "removedSinceExport": 12,
     "snapshotDate": "2026-11-21",
     "snapshotSource": "letterboxd-michaellamb-2026-11-21-05-45-utc"
   },
