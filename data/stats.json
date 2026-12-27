@@ -1,7 +1,7 @@
 {
-  "totalWatched": 2814,
+  "totalWatched": 2815,
   "uniqueFilms": 2269,
-  "totalRewatches": 931,
+  "totalRewatches": 932,
   "averageRating": 3.88,
   "ratingDistribution": {
     "0.5": 11,
@@ -13,7 +13,7 @@
     "3.5": 401,
     "4.0": 590,
     "4.5": 416,
-    "5.0": 631,
+    "5.0": 632,
     "unrated": 134
   },
   "filmsByMonth": {
@@ -129,7 +129,7 @@
     "2026-09": 51,
     "2026-10": 46,
     "2026-11": 43,
-    "2026-12": 62
+    "2026-12": 63
   },
   "heatmapData": [
     {
@@ -6651,6 +6651,10 @@
     {
       "date": "2026-12-26",
       "count": 1
+    },
+    {
+      "date": "2026-12-27",
+      "count": 1
     }
   ],
   "filmYearDistribution": {
@@ -6665,7 +6669,7 @@
     "1990s": 182,
     "2000s": 290,
     "2010s": 775,
-    "2020s": 1305
+    "2020s": 1306
   },
   "mostRewatched": [
     {
@@ -6740,6 +6744,20 @@
     }
   ],
   "recentActivity": [
+    {
+      "guid": "letterboxd-entry-1659459552",
+      "filmTitle": "The Debut",
+      "filmYear": 2026,
+      "watchedDate": "2026-12-27",
+      "memberRating": 5.0,
+      "rewatch": true,
+      "tmdbId": 1391239,
+      "link": "https://letterboxd.com/michaellamb/film/the-debut-2026/1/",
+      "title": "The Debut, 2026 - ★★★★★",
+      "reviewText": "Watched this again with a packed auditorium of strangers at the Sunday matinee",
+      "tags": [],
+      "source": "rss"
+    },
     {
       "guid": "letterboxd-entry-1657818964",
       "filmTitle": "KPop Demon Hunters",
@@ -7005,36 +7023,22 @@
       "reviewText": "Paper thin plot but I don’t care\n\nwhat i do care about is being sold half a story. there are <em>rumors</em> that a director's cut might be released in 2027 which adds 75 minutes. while 3h45m doesn't seem like a reasonable rumor, a director's cut ahead of <em>Secret Wars</em> doesn't feel unreasonable, even if it's just a few minutes like <em>Endgame: Encore</em> or a substantial addition of up to 30m.\n\nwhy did i buy a ticket for a whole movie when you are literally giving me half? I'll pay money for <em>Secret Wars</em> just to see what the fuck happens but I won't spend more money on <em>Doomsday</em>\n\nWatched with Ryan at Capri",
       "tags": [],
       "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1632015793",
-      "filmTitle": "La Bola Negra",
-      "filmYear": 2026,
-      "watchedDate": "2026-12-15",
-      "memberRating": 5.0,
-      "rewatch": true,
-      "tmdbId": 1422041,
-      "link": "https://letterboxd.com/michaellamb/film/la-bola-negra/1/",
-      "title": "La Bola Negra, 2026 - ★★★★★ (contains spoilers)",
-      "reviewText": "<blockquote>Only mystery keeps us alive. Only mystery!</blockquote>\n\nIsabelle Durand, played by Glenn Close\n\na story is a mystery, and the story teller is the revealer of the mystery. this is why film is so compelling: a story is told with both sight and sound, and what you pay attention to is often how the story teller obfuscates the mystery right before your very presence.\n\nLos Javis have delivered to me a profound mystery about the inheritance of queer folks. my experience was enriched by following <em>The History of Sound</em> with this beautiful, generational work of art.\n\nto pass down stories of gay men often involves tragic but life-affirming action.\n\n\"Rafael? I don't understand any of it.\"\n\n<strong>EN ESPAÑA EMPIEZA A AMANECER</strong>",
-      "tags": [],
-      "source": "rss"
     }
   ],
   "highestRated": [
+    {
+      "filmTitle": "The Debut",
+      "filmYear": 2026,
+      "watchedDate": "2026-12-27",
+      "link": "https://letterboxd.com/michaellamb/film/the-debut-2026/1/",
+      "tmdbId": 1391239
+    },
     {
       "filmTitle": "KPop Demon Hunters",
       "filmYear": 2025,
       "watchedDate": "2026-12-26",
       "link": "https://letterboxd.com/michaellamb/film/kpop-demon-hunters/5/",
       "tmdbId": 803796
-    },
-    {
-      "filmTitle": "The Debut",
-      "filmYear": 2026,
-      "watchedDate": "2026-12-25",
-      "link": "https://letterboxd.com/michaellamb/film/the-debut-2026/",
-      "tmdbId": 1391239
     },
     {
       "filmTitle": "It's a Wonderful Life",
@@ -8985,7 +8989,7 @@
   ],
   "dateRange": {
     "earliest": "2007-05-05",
-    "latest": "2026-12-26"
+    "latest": "2026-12-27"
   },
   "byYear": {
     "2007": {
@@ -15662,9 +15666,9 @@
       ]
     },
     "2026": {
-      "totalWatched": 416,
+      "totalWatched": 417,
       "uniqueFilms": 366,
-      "totalRewatches": 151,
+      "totalRewatches": 152,
       "averageRating": 3.93,
       "ratingDistribution": {
         "0.5": 2,
@@ -15676,7 +15680,7 @@
         "3.5": 51,
         "4.0": 87,
         "4.5": 81,
-        "5.0": 97,
+        "5.0": 98,
         "unrated": 7
       },
       "heatmapData": [
@@ -16603,6 +16607,10 @@
         {
           "date": "2026-12-26",
           "count": 1
+        },
+        {
+          "date": "2026-12-27",
+          "count": 1
         }
       ],
       "filmYearDistribution": {
@@ -16616,7 +16624,7 @@
         "1990s": 34,
         "2000s": 29,
         "2010s": 63,
-        "2020s": 245
+        "2020s": 246
       },
       "mostRewatched": [
         {
@@ -16657,16 +16665,16 @@
       ],
       "highestRated": [
         {
+          "filmTitle": "The Debut",
+          "filmYear": 2026,
+          "watchedDate": "2026-12-27",
+          "link": "https://letterboxd.com/michaellamb/film/the-debut-2026/1/"
+        },
+        {
           "filmTitle": "KPop Demon Hunters",
           "filmYear": 2025,
           "watchedDate": "2026-12-26",
           "link": "https://letterboxd.com/michaellamb/film/kpop-demon-hunters/5/"
-        },
-        {
-          "filmTitle": "The Debut",
-          "filmYear": 2026,
-          "watchedDate": "2026-12-25",
-          "link": "https://letterboxd.com/michaellamb/film/the-debut-2026/"
         },
         {
           "filmTitle": "It's a Wonderful Life",
