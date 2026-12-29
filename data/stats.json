@@ -1,7 +1,7 @@
 {
-  "totalWatched": 2815,
+  "totalWatched": 2816,
   "uniqueFilms": 2269,
-  "totalRewatches": 932,
+  "totalRewatches": 933,
   "averageRating": 3.88,
   "ratingDistribution": {
     "0.5": 11,
@@ -12,7 +12,7 @@
     "3.0": 320,
     "3.5": 401,
     "4.0": 590,
-    "4.5": 416,
+    "4.5": 417,
     "5.0": 632,
     "unrated": 134
   },
@@ -129,7 +129,7 @@
     "2026-09": 51,
     "2026-10": 46,
     "2026-11": 43,
-    "2026-12": 63
+    "2026-12": 64
   },
   "heatmapData": [
     {
@@ -6655,6 +6655,10 @@
     {
       "date": "2026-12-27",
       "count": 1
+    },
+    {
+      "date": "2026-12-28",
+      "count": 1
     }
   ],
   "filmYearDistribution": {
@@ -6669,7 +6673,7 @@
     "1990s": 182,
     "2000s": 290,
     "2010s": 775,
-    "2020s": 1306
+    "2020s": 1307
   },
   "mostRewatched": [
     {
@@ -6744,6 +6748,20 @@
     }
   ],
   "recentActivity": [
+    {
+      "guid": "letterboxd-entry-1661634228",
+      "filmTitle": "Werwulf",
+      "filmYear": 2026,
+      "watchedDate": "2026-12-28",
+      "memberRating": 4.5,
+      "rewatch": true,
+      "tmdbId": 1421903,
+      "link": "https://letterboxd.com/michaellamb/film/werwulf/1/",
+      "title": "Werwulf, 2026 - ★★★★½",
+      "reviewText": "mud and blood and guts and bones and bodies. piles of bodies.\n\nbut all i can think about is the snow.",
+      "tags": [],
+      "source": "rss"
+    },
     {
       "guid": "letterboxd-entry-1659459552",
       "filmTitle": "The Debut",
@@ -6824,7 +6842,7 @@
       "tmdbId": 1421903,
       "link": "https://letterboxd.com/michaellamb/film/werwulf/",
       "title": "Werwulf, 2026 - ★★★★",
-      "reviewText": "gonna watch this every Christenmasse now\n\nwatched with Michael, Matthew, Morgan, and Bear",
+      "reviewText": "gonna watch this every Cristenmasse now\n\nwatched with Michael, Matthew, Morgan, and Bear",
       "tags": [],
       "source": "rss"
     },
@@ -7007,20 +7025,6 @@
       "link": "https://letterboxd.com/michaellamb/film/dune-part-three/1/",
       "title": "Dune: Part Three, 2026 - ★★★★",
       "reviewText": "Watched with Paul and Ryan\n\nPaul thought it was boring\n\nI felt like the emotional beats clicked more for me",
-      "tags": [],
-      "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1636726654",
-      "filmTitle": "Avengers: Doomsday",
-      "filmYear": 2026,
-      "watchedDate": "2026-12-17",
-      "memberRating": 1.5,
-      "rewatch": false,
-      "tmdbId": 1003596,
-      "link": "https://letterboxd.com/michaellamb/film/avengers-doomsday/",
-      "title": "Avengers: Doomsday, 2026 - ★½",
-      "reviewText": "Paper thin plot but I don’t care\n\nwhat i do care about is being sold half a story. there are <em>rumors</em> that a director's cut might be released in 2027 which adds 75 minutes. while 3h45m doesn't seem like a reasonable rumor, a director's cut ahead of <em>Secret Wars</em> doesn't feel unreasonable, even if it's just a few minutes like <em>Endgame: Encore</em> or a substantial addition of up to 30m.\n\nwhy did i buy a ticket for a whole movie when you are literally giving me half? I'll pay money for <em>Secret Wars</em> just to see what the fuck happens but I won't spend more money on <em>Doomsday</em>\n\nWatched with Ryan at Capri",
       "tags": [],
       "source": "rss"
     }
@@ -8989,7 +8993,7 @@
   ],
   "dateRange": {
     "earliest": "2007-05-05",
-    "latest": "2026-12-27"
+    "latest": "2026-12-28"
   },
   "byYear": {
     "2007": {
@@ -15666,9 +15670,9 @@
       ]
     },
     "2026": {
-      "totalWatched": 417,
+      "totalWatched": 418,
       "uniqueFilms": 366,
-      "totalRewatches": 152,
+      "totalRewatches": 153,
       "averageRating": 3.93,
       "ratingDistribution": {
         "0.5": 2,
@@ -15679,7 +15683,7 @@
         "3.0": 44,
         "3.5": 51,
         "4.0": 87,
-        "4.5": 81,
+        "4.5": 82,
         "5.0": 98,
         "unrated": 7
       },
@@ -16611,6 +16615,10 @@
         {
           "date": "2026-12-27",
           "count": 1
+        },
+        {
+          "date": "2026-12-28",
+          "count": 1
         }
       ],
       "filmYearDistribution": {
@@ -16624,7 +16632,7 @@
         "1990s": 34,
         "2000s": 29,
         "2010s": 63,
-        "2020s": 246
+        "2020s": 247
       },
       "mostRewatched": [
         {
