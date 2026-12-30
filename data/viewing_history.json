@@ -1,15 +1,29 @@
 [
   {
-    "guid": "letterboxd-entry-1663321419",
+    "guid": "letterboxd-entry-1665991210",
+    "filmTitle": "Digger",
+    "filmYear": 2026,
+    "watchedDate": "2026-12-29",
+    "memberRating": 4.5,
+    "rewatch": true,
+    "tmdbId": 1248832,
+    "link": "https://letterboxd.com/michaellamb/film/digger-2026/2/",
+    "title": "Digger, 2026 - ★★★★½",
+    "reviewText": "Watched with Ryan",
+    "tags": [],
+    "source": "rss"
+  },
+  {
+    "guid": "letterboxd-entry-1661634228",
     "filmTitle": "Werwulf",
     "filmYear": 2026,
     "watchedDate": "2026-12-28",
     "memberRating": 4.5,
     "rewatch": true,
     "tmdbId": 1421903,
-    "link": "https://letterboxd.com/michaellamb/film/werwulf/2/",
+    "link": "https://letterboxd.com/michaellamb/film/werwulf/1/",
     "title": "Werwulf, 2026 - ★★★★½",
-    "reviewText": "Watched with Ryan and Jack",
+    "reviewText": "mud and blood and guts and bones and bodies. piles of bodies.\n\nbut all i can think about is the snow.",
     "tags": [],
     "source": "rss"
   },

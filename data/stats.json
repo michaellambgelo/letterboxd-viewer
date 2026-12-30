@@ -1,7 +1,7 @@
 {
-  "totalWatched": 2816,
+  "totalWatched": 2817,
   "uniqueFilms": 2269,
-  "totalRewatches": 933,
+  "totalRewatches": 934,
   "averageRating": 3.88,
   "ratingDistribution": {
     "0.5": 11,
@@ -12,7 +12,7 @@
     "3.0": 320,
     "3.5": 401,
     "4.0": 590,
-    "4.5": 417,
+    "4.5": 418,
     "5.0": 632,
     "unrated": 134
   },
@@ -129,7 +129,7 @@
     "2026-09": 51,
     "2026-10": 46,
     "2026-11": 43,
-    "2026-12": 64
+    "2026-12": 65
   },
   "heatmapData": [
     {
@@ -6659,6 +6659,10 @@
     {
       "date": "2026-12-28",
       "count": 1
+    },
+    {
+      "date": "2026-12-29",
+      "count": 1
     }
   ],
   "filmYearDistribution": {
@@ -6673,7 +6677,7 @@
     "1990s": 182,
     "2000s": 290,
     "2010s": 775,
-    "2020s": 1307
+    "2020s": 1308
   },
   "mostRewatched": [
     {
@@ -6749,16 +6753,30 @@
   ],
   "recentActivity": [
     {
-      "guid": "letterboxd-entry-1663321419",
+      "guid": "letterboxd-entry-1665991210",
+      "filmTitle": "Digger",
+      "filmYear": 2026,
+      "watchedDate": "2026-12-29",
+      "memberRating": 4.5,
+      "rewatch": true,
+      "tmdbId": 1248832,
+      "link": "https://letterboxd.com/michaellamb/film/digger-2026/2/",
+      "title": "Digger, 2026 - ★★★★½",
+      "reviewText": "Watched with Ryan",
+      "tags": [],
+      "source": "rss"
+    },
+    {
+      "guid": "letterboxd-entry-1661634228",
       "filmTitle": "Werwulf",
       "filmYear": 2026,
       "watchedDate": "2026-12-28",
       "memberRating": 4.5,
       "rewatch": true,
       "tmdbId": 1421903,
-      "link": "https://letterboxd.com/michaellamb/film/werwulf/2/",
+      "link": "https://letterboxd.com/michaellamb/film/werwulf/1/",
       "title": "Werwulf, 2026 - ★★★★½",
-      "reviewText": "Watched with Ryan and Jack",
+      "reviewText": "mud and blood and guts and bones and bodies. piles of bodies.\n\nbut all i can think about is the snow.",
       "tags": [],
       "source": "rss"
     },
@@ -7011,20 +7029,6 @@
       "link": "https://letterboxd.com/michaellamb/film/party-girl-1995/",
       "title": "Party Girl, 1995 - ★★★★½",
       "reviewText": "<blockquote>I'm serious about graduate school!</blockquote>\n\nThis line immediately followed with the image of a man in a jockstrap dancing up on the woman who said it",
-      "tags": [],
-      "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1636167267",
-      "filmTitle": "Dune: Part Three",
-      "filmYear": 2026,
-      "watchedDate": "2026-12-17",
-      "memberRating": 4.0,
-      "rewatch": true,
-      "tmdbId": 1170608,
-      "link": "https://letterboxd.com/michaellamb/film/dune-part-three/1/",
-      "title": "Dune: Part Three, 2026 - ★★★★",
-      "reviewText": "Watched with Paul and Ryan\n\nPaul thought it was boring\n\nI felt like the emotional beats clicked more for me",
       "tags": [],
       "source": "rss"
     }
@@ -8993,7 +8997,7 @@
   ],
   "dateRange": {
     "earliest": "2007-05-05",
-    "latest": "2026-12-28"
+    "latest": "2026-12-29"
   },
   "byYear": {
     "2007": {
@@ -15670,9 +15674,9 @@
       ]
     },
     "2026": {
-      "totalWatched": 418,
-      "uniqueFilms": 366,
-      "totalRewatches": 153,
+      "totalWatched": 419,
+      "uniqueFilms": 367,
+      "totalRewatches": 154,
       "averageRating": 3.93,
       "ratingDistribution": {
         "0.5": 2,
@@ -15683,7 +15687,7 @@
         "3.0": 44,
         "3.5": 51,
         "4.0": 87,
-        "4.5": 82,
+        "4.5": 83,
         "5.0": 98,
         "unrated": 7
       },
@@ -16619,6 +16623,10 @@
         {
           "date": "2026-12-28",
           "count": 1
+        },
+        {
+          "date": "2026-12-29",
+          "count": 1
         }
       ],
       "filmYearDistribution": {
@@ -16632,7 +16640,7 @@
         "1990s": 34,
         "2000s": 29,
         "2010s": 63,
-        "2020s": 247
+        "2020s": 248
       },
       "mostRewatched": [
         {
