@@ -1,7 +1,7 @@
 {
-  "totalWatched": 2817,
+  "totalWatched": 2818,
   "uniqueFilms": 2269,
-  "totalRewatches": 934,
+  "totalRewatches": 935,
   "averageRating": 3.88,
   "ratingDistribution": {
     "0.5": 11,
@@ -12,7 +12,7 @@
     "3.0": 320,
     "3.5": 401,
     "4.0": 590,
-    "4.5": 418,
+    "4.5": 419,
     "5.0": 632,
     "unrated": 134
   },
@@ -129,7 +129,7 @@
     "2026-09": 51,
     "2026-10": 46,
     "2026-11": 43,
-    "2026-12": 65
+    "2026-12": 66
   },
   "heatmapData": [
     {
@@ -6663,6 +6663,10 @@
     {
       "date": "2026-12-29",
       "count": 1
+    },
+    {
+      "date": "2026-12-30",
+      "count": 1
     }
   ],
   "filmYearDistribution": {
@@ -6677,7 +6681,7 @@
     "1990s": 182,
     "2000s": 290,
     "2010s": 775,
-    "2020s": 1308
+    "2020s": 1309
   },
   "mostRewatched": [
     {
@@ -6753,6 +6757,20 @@
   ],
   "recentActivity": [
     {
+      "guid": "letterboxd-entry-1666968611",
+      "filmTitle": "Digger",
+      "filmYear": 2026,
+      "watchedDate": "2026-12-30",
+      "memberRating": 4.5,
+      "rewatch": true,
+      "tmdbId": 1248832,
+      "link": "https://letterboxd.com/michaellamb/film/digger-2026/3/",
+      "title": "Digger, 2026 - ★★★★½ (contains spoilers)",
+      "reviewText": "I was so annoyed the first time I watched the trailer for DIGGER that I told myself I had to see the film, just to understand why Tom Cruise would agree to a cut like that. It plays a 2.5-minute highlight reel of his career before letting the viewer know there's a new Tom Cruise movie coming. The trailer for the film itself is so insistent on the climate change theme, and nothing else, that it comes off preachy.\n\nStill, I approached the film with curiosity. Iñárritu's AMORES PERROS (2000), BIRDMAN (2014), and THE REVENANT (2015) had all impressed me, and I came away surprised that critics have panned this one so widely.\n\nThen I thought about what the filmmakers had told us, and it felt as though someone was working hard to keep secrets. The film has an image for this. In an early scene, the POTUS and Digger Rockwell hold an emergency meeting in Rockwell's home to address an ecological disaster caused by his company's oil drilling, and a firewall device is in place. It's as if the same device had been switched on around the film, preventing its contents from being discussed.\n\nI don't think that detail is incidental. Oil companies have so much influence over the media that I suspect they have an established protocol for films like this one. By including the device so specifically, DIGGER is commenting on that.\n\nWhat the marketing never hinted at is that the entire character of Digger Rockwell exists within a play. The film eventually reveals this by breaking the fourth wall, and the knowledge enhances Cruise's performance. He is actually playing Curtis, a frustrated actor trying to reconcile Digger the man with Digger the character, who was written to elicit a specific reaction from the audience. I found it effective and moving. It gave me chills.\n\nIt also changed how I see that first trailer. I believe Cruise was frustrated too, as an actor trying to make this movie successful, and that the highlight reel is where it shows. It seems like it was the only trailer most people saw, and it really just made them ask: why? For me, that question was enough to buy a ticket.",
+      "tags": [],
+      "source": "rss"
+    },
+    {
       "guid": "letterboxd-entry-1665991210",
       "filmTitle": "Digger",
       "filmYear": 2026,
@@ -6767,16 +6785,16 @@
       "source": "rss"
     },
     {
-      "guid": "letterboxd-entry-1661634228",
+      "guid": "letterboxd-entry-1663321419",
       "filmTitle": "Werwulf",
       "filmYear": 2026,
       "watchedDate": "2026-12-28",
       "memberRating": 4.5,
       "rewatch": true,
       "tmdbId": 1421903,
-      "link": "https://letterboxd.com/michaellamb/film/werwulf/1/",
+      "link": "https://letterboxd.com/michaellamb/film/werwulf/2/",
       "title": "Werwulf, 2026 - ★★★★½",
-      "reviewText": "mud and blood and guts and bones and bodies. piles of bodies.\n\nbut all i can think about is the snow.",
+      "reviewText": "Watched with Ryan and Jack",
       "tags": [],
       "source": "rss"
     },
@@ -7015,20 +7033,6 @@
       "link": "https://letterboxd.com/michaellamb/film/ray-gunn/",
       "title": "Ray Gunn, 2026 - ★★★★",
       "reviewText": "there's a bit more slapstick in this than i'd personally prefer, but it also works to be a high quality family film. it's got some things i don't imagine i'd see anywhere else, and i love it for that.",
-      "tags": [],
-      "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1638773608",
-      "filmTitle": "Party Girl",
-      "filmYear": 1995,
-      "watchedDate": "2026-12-18",
-      "memberRating": 4.5,
-      "rewatch": false,
-      "tmdbId": 36196,
-      "link": "https://letterboxd.com/michaellamb/film/party-girl-1995/",
-      "title": "Party Girl, 1995 - ★★★★½",
-      "reviewText": "<blockquote>I'm serious about graduate school!</blockquote>\n\nThis line immediately followed with the image of a man in a jockstrap dancing up on the woman who said it",
       "tags": [],
       "source": "rss"
     }
@@ -8997,7 +9001,7 @@
   ],
   "dateRange": {
     "earliest": "2007-05-05",
-    "latest": "2026-12-29"
+    "latest": "2026-12-30"
   },
   "byYear": {
     "2007": {
@@ -15674,10 +15678,10 @@
       ]
     },
     "2026": {
-      "totalWatched": 419,
+      "totalWatched": 420,
       "uniqueFilms": 367,
-      "totalRewatches": 154,
-      "averageRating": 3.93,
+      "totalRewatches": 155,
+      "averageRating": 3.94,
       "ratingDistribution": {
         "0.5": 2,
         "1.0": 5,
@@ -15687,7 +15691,7 @@
         "3.0": 44,
         "3.5": 51,
         "4.0": 87,
-        "4.5": 83,
+        "4.5": 84,
         "5.0": 98,
         "unrated": 7
       },
@@ -16627,6 +16631,10 @@
         {
           "date": "2026-12-29",
           "count": 1
+        },
+        {
+          "date": "2026-12-30",
+          "count": 1
         }
       ],
       "filmYearDistribution": {
@@ -16640,7 +16648,7 @@
         "1990s": 34,
         "2000s": 29,
         "2010s": 63,
-        "2020s": 248
+        "2020s": 249
       },
       "mostRewatched": [
         {
