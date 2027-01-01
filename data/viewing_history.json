@@ -1,15 +1,29 @@
 [
   {
-    "guid": "letterboxd-entry-1671141171",
+    "guid": "letterboxd-entry-1671564846",
     "filmTitle": "Digger",
     "filmYear": 2026,
     "watchedDate": "2027-01-01",
     "memberRating": 4.5,
     "rewatch": true,
     "tmdbId": 1248832,
-    "link": "https://letterboxd.com/michaellamb/film/digger-2026/4/",
+    "link": "https://letterboxd.com/michaellamb/film/digger-2026/5/",
     "title": "Digger, 2026 - ★★★★½",
-    "reviewText": "last film of 2026 &amp;&amp; first film of 2027",
+    "reviewText": "studying",
+    "tags": [],
+    "source": "rss"
+  },
+  {
+    "guid": "letterboxd-entry-1671870147",
+    "filmTitle": "Cosmopolis",
+    "filmYear": 2012,
+    "watchedDate": "2027-01-01",
+    "memberRating": 4.0,
+    "rewatch": true,
+    "tmdbId": 49014,
+    "link": "https://letterboxd.com/michaellamb/film/cosmopolis/1/",
+    "title": "Cosmopolis, 2012 - ★★★★",
+    "reviewText": "First watch on Blu-ray",
     "tags": [],
     "source": "rss"
   },
@@ -42,16 +56,16 @@
     "source": "rss"
   },
   {
-    "guid": "letterboxd-entry-1661634228",
+    "guid": "letterboxd-entry-1663321419",
     "filmTitle": "Werwulf",
     "filmYear": 2026,
     "watchedDate": "2026-12-28",
     "memberRating": 4.5,
     "rewatch": true,
     "tmdbId": 1421903,
-    "link": "https://letterboxd.com/michaellamb/film/werwulf/1/",
+    "link": "https://letterboxd.com/michaellamb/film/werwulf/2/",
     "title": "Werwulf, 2026 - ★★★★½",
-    "reviewText": "mud and blood and guts and bones and bodies. piles of bodies.\n\nbut all i can think about is the snow.",
+    "reviewText": "Watched with Ryan and Jack",
     "tags": [],
     "source": "rss"
   },
