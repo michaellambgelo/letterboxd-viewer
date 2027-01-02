@@ -1,7 +1,7 @@
 {
-  "totalWatched": 2820,
+  "totalWatched": 2821,
   "uniqueFilms": 2269,
-  "totalRewatches": 937,
+  "totalRewatches": 938,
   "averageRating": 3.88,
   "ratingDistribution": {
     "0.5": 11,
@@ -13,7 +13,7 @@
     "3.5": 401,
     "4.0": 591,
     "4.5": 420,
-    "5.0": 632,
+    "5.0": 633,
     "unrated": 134
   },
   "filmsByMonth": {
@@ -130,7 +130,7 @@
     "2026-10": 46,
     "2026-11": 43,
     "2026-12": 66,
-    "2027-01": 2
+    "2027-01": 3
   },
   "heatmapData": [
     {
@@ -6671,7 +6671,7 @@
     },
     {
       "date": "2027-01-01",
-      "count": 2
+      "count": 3
     }
   ],
   "filmYearDistribution": {
@@ -6685,7 +6685,7 @@
     "1980s": 97,
     "1990s": 182,
     "2000s": 290,
-    "2010s": 776,
+    "2010s": 777,
     "2020s": 1310
   },
   "mostRewatched": [
@@ -6762,30 +6762,44 @@
   ],
   "recentActivity": [
     {
-      "guid": "letterboxd-entry-1671564846",
+      "guid": "letterboxd-entry-1671141171",
       "filmTitle": "Digger",
       "filmYear": 2026,
       "watchedDate": "2027-01-01",
       "memberRating": 4.5,
       "rewatch": true,
       "tmdbId": 1248832,
-      "link": "https://letterboxd.com/michaellamb/film/digger-2026/5/",
+      "link": "https://letterboxd.com/michaellamb/film/digger-2026/4/",
       "title": "Digger, 2026 - ★★★★½",
-      "reviewText": "studying",
+      "reviewText": "last film of 2026 &amp;&amp; first film of 2027",
       "tags": [],
       "source": "rss"
     },
     {
-      "guid": "letterboxd-entry-1671870147",
+      "guid": "letterboxd-entry-1672886390",
       "filmTitle": "Cosmopolis",
       "filmYear": 2012,
       "watchedDate": "2027-01-01",
       "memberRating": 4.0,
       "rewatch": true,
       "tmdbId": 49014,
-      "link": "https://letterboxd.com/michaellamb/film/cosmopolis/1/",
+      "link": "https://letterboxd.com/michaellamb/film/cosmopolis/2/",
       "title": "Cosmopolis, 2012 - ★★★★",
       "reviewText": "First watch on Blu-ray",
+      "tags": [],
+      "source": "rss"
+    },
+    {
+      "guid": "letterboxd-entry-1673145117",
+      "filmTitle": "High Life",
+      "filmYear": 2018,
+      "watchedDate": "2027-01-01",
+      "memberRating": 5.0,
+      "rewatch": true,
+      "tmdbId": 376865,
+      "link": "https://letterboxd.com/michaellamb/film/high-life-2018/2/",
+      "title": "High Life, 2018 - ★★★★★",
+      "reviewText": "First watch on Blu-ray\n\nBoth of my cats who died in 2024 took their names from Monte and Willow. This was the last film I watched before adopting them, which was why they got those names. This is my first rewatch since 2021.",
       "tags": [],
       "source": "rss"
     },
@@ -6818,16 +6832,16 @@
       "source": "rss"
     },
     {
-      "guid": "letterboxd-entry-1663321419",
+      "guid": "letterboxd-entry-1661634228",
       "filmTitle": "Werwulf",
       "filmYear": 2026,
       "watchedDate": "2026-12-28",
       "memberRating": 4.5,
       "rewatch": true,
       "tmdbId": 1421903,
-      "link": "https://letterboxd.com/michaellamb/film/werwulf/2/",
+      "link": "https://letterboxd.com/michaellamb/film/werwulf/1/",
       "title": "Werwulf, 2026 - ★★★★½",
-      "reviewText": "Watched with Ryan and Jack",
+      "reviewText": "mud and blood and guts and bones and bodies. piles of bodies.\n\nbut all i can think about is the snow.",
       "tags": [],
       "source": "rss"
     },
@@ -7026,23 +7040,16 @@
       "reviewText": "the soundtrack is a warm hug.\n\nthe Hugh Kavanaugh scene is straight out of <em>Groundhog Day</em> (1993)\n\ni would absolutely read <em>Light and Magic in the Ancient World</em>\n\n<blockquote>\"Merry Christmas. What the fuck just happened?\"</blockquote>",
       "tags": [],
       "source": "rss"
-    },
-    {
-      "guid": "letterboxd-entry-1650408936",
-      "filmTitle": "Wake Up Dead Man",
-      "filmYear": 2025,
-      "watchedDate": "2026-12-23",
-      "memberRating": 5.0,
-      "rewatch": true,
-      "tmdbId": 812583,
-      "link": "https://letterboxd.com/michaellamb/film/wake-up-dead-man/5/",
-      "title": "Wake Up Dead Man, 2025 - ★★★★★",
-      "reviewText": "i love this movie so much",
-      "tags": [],
-      "source": "rss"
     }
   ],
   "highestRated": [
+    {
+      "filmTitle": "High Life",
+      "filmYear": 2018,
+      "watchedDate": "2027-01-01",
+      "link": "https://letterboxd.com/michaellamb/film/high-life-2018/2/",
+      "tmdbId": 376865
+    },
     {
       "filmTitle": "The Debut",
       "filmYear": 2026,
@@ -16756,10 +16763,10 @@
       ]
     },
     "2027": {
-      "totalWatched": 2,
-      "uniqueFilms": 2,
-      "totalRewatches": 2,
-      "averageRating": 4.25,
+      "totalWatched": 3,
+      "uniqueFilms": 3,
+      "totalRewatches": 3,
+      "averageRating": 4.5,
       "ratingDistribution": {
         "0.5": 0,
         "1.0": 0,
@@ -16770,21 +16777,28 @@
         "3.5": 0,
         "4.0": 1,
         "4.5": 1,
-        "5.0": 0,
+        "5.0": 1,
         "unrated": 0
       },
       "heatmapData": [
         {
           "date": "2027-01-01",
-          "count": 2
+          "count": 3
         }
       ],
       "filmYearDistribution": {
-        "2010s": 1,
+        "2010s": 2,
         "2020s": 1
       },
       "mostRewatched": [],
-      "highestRated": []
+      "highestRated": [
+        {
+          "filmTitle": "High Life",
+          "filmYear": 2018,
+          "watchedDate": "2027-01-01",
+          "link": "https://letterboxd.com/michaellamb/film/high-life-2018/2/"
+        }
+      ]
     }
   },
   "tagCloud": {
